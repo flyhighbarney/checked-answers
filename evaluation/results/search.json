@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-30",
+  "questions": 40,
+  "passages": 221,
+  "top_k": 5,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "backend": "local",
+  "python": "3.12.10",
+  "methods": [
+    {
+      "name": "meaning",
+      "hit_at_1": 0.7,
+      "hit_at_5": 0.95,
+      "mrr": 0.7958
+    },
+    {
+      "name": "keyword",
+      "hit_at_1": 0.375,
+      "hit_at_5": 0.625,
+      "mrr": 0.4813
+    }
+  ],
+  "hit_at_5_difference_95_range": [
+    0.175,
+    0.475
+  ],
+  "by_style": {
+    "plain": [
+      {
+        "name": "meaning",
+        "hit_at_1": 0.7142857142857143,
+        "hit_at_5": 0.9523809523809523,
+        "mrr": 0.7976
+      },
+      {
+        "name": "keyword",
+        "hit_at_1": 0.6190476190476191,
+        "hit_at_5": 0.9047619047619048,
+        "mrr": 0.7421
+      }
+    ],
+    "different_words": [
+      {
+        "name": "meaning",
+        "hit_at_1": 0.6842105263157895,
+        "hit_at_5": 0.9473684210526315,
+        "mrr": 0.7939
+      },
+      {
+        "name": "keyword",
+        "hit_at_1": 0.10526315789473684,
+        "hit_at_5": 0.3157894736842105,
+        "mrr": 0.193
+      }
+    ]
+  },
+  "details": [
+    {
+      "id": "q01",
+      "question": "How many hours of sleep should a teenager get?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q02",
+      "question": "How long is one sleep cycle, and how many happen each night?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q03",
+      "question": "In which part of the night's rest do people see vivid stories?",
+      "style": "different_words",
+      "meaning_rank": 2,
+      "keyword_rank": null
+    },
+    {
+      "id": "q04",
+      "question": "What chemical builds up all day and makes me drowsy?",
+      "style": "different_words",
+      "meaning_rank": 4,
+      "keyword_rank": null
+    },
+    {
+      "id": "q05",
+      "question": "Why do grandparents tend to wake so early in the morning?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": 3
+    },
+    {
+      "id": "q06",
+      "question": "Can looking at my mobile late in the evening keep me up?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q07",
+      "question": "Am I more likely to catch a cold if I skimp on rest?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": 3
+    },
+    {
+      "id": "q08",
+      "question": "How does lack of sleep affect hunger and weight?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q09",
+      "question": "What does the bedside air-blowing machine for breathing pauses actually do?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q10",
+      "question": "What are the side effects or problems of using a CPAP machine?",
+      "style": "plain",
+      "meaning_rank": 3,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q11",
+      "question": "Can a dentist make something to stop my throat closing at night?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q12",
+      "question": "What kinds of surgery are there for sleep apnea?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q13",
+      "question": "How would I know if someone stops breathing while they're asleep?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q14",
+      "question": "Why does drinking alcohol raise the risk of sleep apnea?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q15",
+      "question": "Is it safe to get behind the wheel with an untreated night breathing problem?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q16",
+      "question": "How do doctors diagnose sleep apnea?",
+      "style": "plain",
+      "meaning_rank": 3,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q17",
+      "question": "What is usually recommended first for long-term insomnia?",
+      "style": "plain",
+      "meaning_rank": 4,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q18",
+      "question": "Can stress and worry cause insomnia?",
+      "style": "plain",
+      "meaning_rank": 2,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q19",
+      "question": "Do ladies or gents more often struggle to drop off and stay asleep?",
+      "style": "different_words",
+      "meaning_rank": 2,
+      "keyword_rank": null
+    },
+    {
+      "id": "q20",
+      "question": "What should I write in a sleep diary?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q21",
+      "question": "Are over-the-counter sleep aids with antihistamines safe?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q22",
+      "question": "Which doctor-ordered sleeping pills can get you hooked?",
+      "style": "different_words",
+      "meaning_rank": null,
+      "keyword_rank": null
+    },
+    {
+      "id": "q23",
+      "question": "Does exercising late in the evening make it harder to sleep?",
+      "style": "plain",
+      "meaning_rank": 3,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q24",
+      "question": "How long should an adult nap?",
+      "style": "plain",
+      "meaning_rank": null,
+      "keyword_rank": 3
+    },
+    {
+      "id": "q25",
+      "question": "Will a latte after lunch still affect me at bedtime?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q26",
+      "question": "Tips for people who work overnight and have to rest in daylight?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q27",
+      "question": "Can you make up for lost sleep by napping?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q28",
+      "question": "What is it called when you nod off for seconds without realising?",
+      "style": "different_words",
+      "meaning_rank": 3,
+      "keyword_rank": null
+    },
+    {
+      "id": "q29",
+      "question": "Is driving while sleepy as dangerous as driving drunk?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q30",
+      "question": "Why would someone's muscles suddenly give way when they laugh?",
+      "style": "different_words",
+      "meaning_rank": 2,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q31",
+      "question": "How do doctors usually treat narcolepsy?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q32",
+      "question": "What is a circadian rhythm disorder?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 2
+    },
+    {
+      "id": "q33",
+      "question": "Which US state has the most adults not getting enough sleep?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q34",
+      "question": "In which parts of America are kids most often short on rest?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q35",
+      "question": "Does melatonin help with jet lag?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q36",
+      "question": "Do sleep gummies and pills really hold the amount printed on the bottle?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q37",
+      "question": "Can I take melatonin if I'm on blood thinners?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 4
+    },
+    {
+      "id": "q38",
+      "question": "Can chamomile tea help me sleep?",
+      "style": "plain",
+      "meaning_rank": 1,
+      "keyword_rank": 1
+    },
+    {
+      "id": "q39",
+      "question": "Will putting on some songs at night improve my rest?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    },
+    {
+      "id": "q40",
+      "question": "Do slow Chinese movement exercises help older people rest better?",
+      "style": "different_words",
+      "meaning_rank": 1,
+      "keyword_rank": null
+    }
+  ]
+}
