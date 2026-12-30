@@ -1,6 +1,6 @@
 # Checked Answers
 
-**Status:** Designing. Nothing is built yet. Written December 30, 2026. Working name.
+**Status, December 30, 2026:** Search, web page, review and tests work on one computer. The local Qwen model, Pinecone, PostgreSQL, Docker and GitHub Actions have code but have not been run. Nothing is published. Working name.
 
 ## Problem
 People ask AI about sleep and health, and it can sound sure when it is wrong. The team running it often cannot tell which answers were bad, or whether a change made it better.
@@ -19,32 +19,32 @@ It gives general information, not medical advice. The app says so on every page.
 | Part | Tool |
 |---|---|
 | API | Python, FastAPI, Pydantic |
-| Search | sentence-transformers and Pinecone Starter (free; it blocks at the limit instead of billing) |
+| Search | sentence-transformers with a local index. Pinecone Starter is optional and has not been run |
 | Answers | Local Qwen model through Ollama |
-| Database | PostgreSQL (local in Docker, or a free Supabase project) |
+| Database | SQLite now. The code also supports PostgreSQL (not tested) |
 | Page | Vue |
 | Packaging and tests | Docker, pytest, GitHub Actions |
-| Text | Public health pages, such as MedlinePlus. Check the reuse terms of each source first |
+| Text | 29 public pages from NHLBI, CDC and NCCIH. Reuse terms are in `data/README.md` |
 
 AWS is not needed for version 1.
 The live demo needs a free host. A local model may not run there, so the public version can show search results and saved, reviewed answers. Say so on the page.
 
 ## Build order
-| Step | Work | What it proves |
+| Step | Work | State |
 |---|---|---|
-| 1 | Load the text, store it in Pinecone, `POST /search`, tests | Working vector search with FastAPI |
-| 2 | 40 test questions written before tuning; compare with keyword search | A real, measured result |
-| 3 | `POST /answer` with sources and "I'm not sure" | RAG |
-| 4 | Vue app, review page, PostgreSQL record | Full stack |
-| 5 | Dashboard and prompt A/B test | AI evaluation |
-| 6 | Docker, GitHub Actions, demo, README | Published project |
+| 1 | Load the text, `POST /search`, tests | Done with the local index. Pinecone waits for a key |
+| 2 | 40 test questions written before tuning; compare with keyword search | Done: right passage in the top 5 for 95% by meaning, 62.5% by keyword |
+| 3 | `POST /answer` with sources and "I'm not sure" | Code and tests done. Not run with the real model |
+| 4 | Vue app, review page, SQL record | Done with SQLite |
+| 5 | Dashboard and prompt A/B test | Dashboard done. Prompt test not run |
+| 6 | Docker, GitHub Actions, demo, README | README done. Docker and Actions written, never run. No demo site |
 
 Steps 1 and 2 make a small working version on their own.
 
 ## Done when
-- [ ] Test questions were written before tuning, and real results are in the README, good or bad
-- [ ] Every answer shows a source, and a test fails if a source was not in the search results
-- [ ] No names or personal health details are stored; the app tells people not to enter them
-- [ ] Limits are written down: small test set, general information only
+- [x] Test questions were written before tuning, and real results are in the README, good or bad
+- [x] Every answer shows a source, and a test fails if a source was not in the search results
+- [ ] No names or personal health details are stored. Partly: the app tells people not to enter them and refuses email addresses and phone-like numbers, but it cannot spot names or health stories
+- [x] Limits are written down: small test set, general information only
 - [ ] gitleaks passes before the first push
-- [ ] `EXPLAIN.md` explains every part in simple English
+- [x] `EXPLAIN.md` explains every part in simple English

@@ -1,5 +1,5 @@
 # Checked Answers: build brief
-Written December 30, 2026. Status: designing, nothing built yet. The full plan is in `PROJECT.md`.
+Written December 30, 2026. This is the original brief; the current state and plan are in `PROJECT.md`.
 
 ## Purpose
 A small, honest demo of checked AI answers: search by meaning, answers with sources, human review, and measured quality.

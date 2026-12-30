@@ -1,0 +1,9 @@
+.git
+.venv
+.cache
+.env
+**/node_modules
+web/dist
+data/raw
+data/index
+*.db

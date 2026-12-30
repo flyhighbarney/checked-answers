@@ -86,7 +86,7 @@ def passages(page_id: str, found) -> list[tuple[str, str]]:
 
     def flush():
         if buf and len(" ".join(buf).split()) >= MIN_WORDS:
-            out.append((heading, " ".join(buf)))
+            out.append((heading, "\n".join(buf)))
         buf.clear()
 
     for head, text in found:
