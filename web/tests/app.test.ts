@@ -100,7 +100,7 @@ describe('Ask', () => {
     const box = page.get('.unsure')
     expect(box.text()).toContain("I'm not sure")
     expect(box.text()).toContain('did not match the question closely enough')
-    expect(box.text()).toContain('sent to a person for review')
+    expect(box.text()).toContain('saved for a person to review')
     expect(page.text()).toContain('Closest passages found')
     expect(page.findAll('.passage')).toHaveLength(3)
     expect(page.text()).not.toContain('Hidden text')

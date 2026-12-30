@@ -10,3 +10,4 @@ data/raw/
 data/index/
 *.db
 *.log
+.claude/
