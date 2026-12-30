@@ -1,0 +1,731 @@
+{
+ "about": "Test questions for searching the public sleep-health passages in data/passages.jsonl. Written from the passage text before any search results were seen. 'test' and 'test_no_answer' are for measuring; 'dev' and 'dev_no_answer' are only for choosing a threshold. 'expected' lists the passages that each answer the question on their own.",
+ "test": [
+  {
+   "id": "q01",
+   "question": "How many hours of sleep should a teenager get?",
+   "expected": [
+    "sleep-how-much-02",
+    "deprivation-how-much-01",
+    "cdc-about-02"
+   ],
+   "answer_points": [
+    "Teens should sleep 8 to 10 hours a day"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q02",
+   "question": "How long is one sleep cycle, and how many happen each night?",
+   "expected": [
+    "sleep-stages-01"
+   ],
+   "answer_points": [
+    "The cycle starts over every 80 to 100 minutes",
+    "There are usually four to six cycles a night"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q03",
+   "question": "In which part of the night's rest do people see vivid stories?",
+   "expected": [
+    "sleep-stages-03"
+   ],
+   "answer_points": [
+    "Dreaming usually happens during REM sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q04",
+   "question": "What chemical builds up all day and makes me drowsy?",
+   "expected": [
+    "sleep-wake-cycle-03"
+   ],
+   "answer_points": [
+    "Adenosine rises in the brain while you are awake",
+    "Rising levels signal a shift toward sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q05",
+   "question": "Why do grandparents tend to wake so early in the morning?",
+   "expected": [
+    "sleep-wake-cycle-02"
+   ],
+   "answer_points": [
+    "Body clock rhythm and timing decline with age",
+    "Older adults usually sleep less and wake up earlier"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q06",
+   "question": "Can looking at my mobile late in the evening keep me up?",
+   "expected": [
+    "sleep-wake-cycle-06",
+    "insomnia-treatment-01",
+    "deprivation-habits-02",
+    "insomnia-causes-05",
+    "complementary-11",
+    "cdc-about-04"
+   ],
+   "answer_points": [
+    "Light from electronic devices can disrupt sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q07",
+   "question": "Am I more likely to catch a cold if I skimp on rest?",
+   "expected": [
+    "sleep-why-important-05",
+    "cdc-about-03",
+    "deprivation-effects-09",
+    "insomnia-living-04",
+    "complementary-07"
+   ],
+   "answer_points": [
+    "Too little sleep can make infections more likely"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q08",
+   "question": "How does lack of sleep affect hunger and weight?",
+   "expected": [
+    "sleep-why-important-04",
+    "deprivation-effects-08",
+    "insomnia-living-04"
+   ],
+   "answer_points": [
+    "Too little sleep changes the hormones that control hunger",
+    "It can raise the risk of overweight and obesity"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q09",
+   "question": "What does the bedside air-blowing machine for breathing pauses actually do?",
+   "expected": [
+    "apnea-treatment-03"
+   ],
+   "answer_points": [
+    "It provides air pressure to keep the airways open during sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q10",
+   "question": "What are the side effects or problems of using a CPAP machine?",
+   "expected": [
+    "apnea-treatment-04",
+    "apnea-living-05"
+   ],
+   "answer_points": [
+    "Dry mouth or a stuffy or runny nose can occur"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q11",
+   "question": "Can a dentist make something to stop my throat closing at night?",
+   "expected": [
+    "apnea-treatment-06"
+   ],
+   "answer_points": [
+    "A dentist or orthodontist can custom fit an oral device",
+    "It helps prevent blocked airways during sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q12",
+   "question": "What kinds of surgery are there for sleep apnea?",
+   "expected": [
+    "apnea-treatment-09"
+   ],
+   "answer_points": [
+    "Options include hypoglossal nerve stimulation, tonsillectomy and jaw advancement"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q13",
+   "question": "How would I know if someone stops breathing while they're asleep?",
+   "expected": [
+    "apnea-symptoms-01",
+    "complementary-38",
+    "apnea-what-01"
+   ],
+   "answer_points": [
+    "Gasping for air and loud snoring are signs"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q14",
+   "question": "Why does drinking alcohol raise the risk of sleep apnea?",
+   "expected": [
+    "apnea-causes-04",
+    "apnea-causes-05"
+   ],
+   "answer_points": [
+    "Alcohol can relax mouth and throat muscles, which may close the airway"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q15",
+   "question": "Is it safe to get behind the wheel with an untreated night breathing problem?",
+   "expected": [
+    "apnea-living-09"
+   ],
+   "answer_points": [
+    "Untreated sleep apnea can cause daytime sleepiness and road accidents",
+    "Do not drive if you feel tired or sleepy"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q16",
+   "question": "How do doctors diagnose sleep apnea?",
+   "expected": [
+    "apnea-diagnosis-02",
+    "apnea-what-03",
+    "apnea-symptoms-02"
+   ],
+   "answer_points": [
+    "A sleep study can help diagnose it"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q17",
+   "question": "What is usually recommended first for long-term insomnia?",
+   "expected": [
+    "insomnia-treatment-04",
+    "melatonin-14",
+    "mind-body-01",
+    "complementary-01",
+    "complementary-10"
+   ],
+   "answer_points": [
+    "Cognitive behavioral therapy for insomnia (CBT-I)"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q18",
+   "question": "Can stress and worry cause insomnia?",
+   "expected": [
+    "insomnia-causes-06",
+    "insomnia-what-01"
+   ],
+   "answer_points": [
+    "Stress can cause or raise the risk of insomnia"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q19",
+   "question": "Do ladies or gents more often struggle to drop off and stay asleep?",
+   "expected": [
+    "insomnia-causes-07"
+   ],
+   "answer_points": [
+    "Insomnia is more common in women than in men"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q20",
+   "question": "What should I write in a sleep diary?",
+   "expected": [
+    "insomnia-diagnosis-02",
+    "cdc-about-08",
+    "apnea-diagnosis-03"
+   ],
+   "answer_points": [
+    "Record when you sleep, wake and nap, or how long and how well you sleep"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q21",
+   "question": "Are over-the-counter sleep aids with antihistamines safe?",
+   "expected": [
+    "insomnia-treatment-09"
+   ],
+   "answer_points": [
+    "Antihistamines can be unsafe for some people",
+    "Talk to your doctor before taking them"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q22",
+   "question": "Which doctor-ordered sleeping pills can get you hooked?",
+   "expected": [
+    "insomnia-treatment-07"
+   ],
+   "answer_points": [
+    "Benzodiazepines can be habit-forming",
+    "They should be taken for only a few weeks"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q23",
+   "question": "Does exercising late in the evening make it harder to sleep?",
+   "expected": [
+    "insomnia-treatment-02",
+    "deprivation-habits-02",
+    "complementary-11"
+   ],
+   "answer_points": [
+    "Avoid intense exercise close to bedtime"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q24",
+   "question": "How long should an adult nap?",
+   "expected": [
+    "deprivation-habits-03"
+   ],
+   "answer_points": [
+    "Adults should nap for no more than 20 minutes"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q25",
+   "question": "Will a latte after lunch still affect me at bedtime?",
+   "expected": [
+    "deprivation-habits-03",
+    "cdc-about-04"
+   ],
+   "answer_points": [
+    "Effects of caffeine can last up to 8 hours",
+    "Avoid caffeine in the afternoon or evening"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q26",
+   "question": "Tips for people who work overnight and have to rest in daylight?",
+   "expected": [
+    "deprivation-habits-05"
+   ],
+   "answer_points": [
+    "Remove light and sound from the bedroom",
+    "Limit caffeine to the first part of the shift"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q27",
+   "question": "Can you make up for lost sleep by napping?",
+   "expected": [
+    "deprivation-how-much-02"
+   ],
+   "answer_points": [
+    "Naps do not give all the benefits of nighttime sleep, so you cannot really make it up"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q28",
+   "question": "What is it called when you nod off for seconds without realising?",
+   "expected": [
+    "deprivation-effects-10",
+    "deprivation-effects-11"
+   ],
+   "answer_points": [
+    "It is called microsleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q29",
+   "question": "Is driving while sleepy as dangerous as driving drunk?",
+   "expected": [
+    "deprivation-effects-12"
+   ],
+   "answer_points": [
+    "Sleep deficiency harms driving as much as or more than being drunk"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q30",
+   "question": "Why would someone's muscles suddenly give way when they laugh?",
+   "expected": [
+    "narcolepsy-02"
+   ],
+   "answer_points": [
+    "This is cataplexy, a symptom of type 1 narcolepsy",
+    "Emotions such as laughter can trigger it"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q31",
+   "question": "How do doctors usually treat narcolepsy?",
+   "expected": [
+    "narcolepsy-05",
+    "narcolepsy-07"
+   ],
+   "answer_points": [
+    "Healthy sleep habits and scheduled naps",
+    "Medicines can help you stay awake"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q32",
+   "question": "What is a circadian rhythm disorder?",
+   "expected": [
+    "circadian-01",
+    "circadian-02"
+   ],
+   "answer_points": [
+    "The body's internal clock is out of sync with the environment"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q33",
+   "question": "Which US state has the most adults not getting enough sleep?",
+   "expected": [
+    "cdc-adults-04"
+   ],
+   "answer_points": [
+    "In 2022 Hawaii was highest, at 46%"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q34",
+   "question": "In which parts of America are kids most often short on rest?",
+   "expected": [
+    "cdc-children-04"
+   ],
+   "answer_points": [
+    "In 2020-2021 the highest was Louisiana, at 50%"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q35",
+   "question": "Does melatonin help with jet lag?",
+   "expected": [
+    "melatonin-03",
+    "melatonin-04",
+    "melatonin-02",
+    "complementary-26",
+    "complementary-01"
+   ],
+   "answer_points": [
+    "Melatonin may help with jet lag"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q36",
+   "question": "Do sleep gummies and pills really hold the amount printed on the bottle?",
+   "expected": [
+    "melatonin-24",
+    "complementary-30",
+    "melatonin-23"
+   ],
+   "answer_points": [
+    "Many melatonin products did not match their labels"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q37",
+   "question": "Can I take melatonin if I'm on blood thinners?",
+   "expected": [
+    "melatonin-18"
+   ],
+   "answer_points": [
+    "People taking blood thinners need medical supervision"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q38",
+   "question": "Can chamomile tea help me sleep?",
+   "expected": [
+    "complementary-32"
+   ],
+   "answer_points": [
+    "There is no conclusive evidence that it helps"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "q39",
+   "question": "Will putting on some songs at night improve my rest?",
+   "expected": [
+    "complementary-12",
+    "complementary-13",
+    "insomnia-treatment-03"
+   ],
+   "answer_points": [
+    "Listening to music may help sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "q40",
+   "question": "Do slow Chinese movement exercises help older people rest better?",
+   "expected": [
+    "complementary-17",
+    "mind-body-02",
+    "complementary-01"
+   ],
+   "answer_points": [
+    "Tai chi may help improve sleep quality"
+   ],
+   "style": "different_words"
+  }
+ ],
+ "test_no_answer": [
+  {
+   "id": "n01",
+   "question": "What helps with restless legs at night?",
+   "why": "Restless legs is not mentioned."
+  },
+  {
+   "id": "n02",
+   "question": "How can I stop grinding my teeth while asleep?",
+   "why": "Teeth grinding is not mentioned; mouthpieces are discussed only for sleep apnea."
+  },
+  {
+   "id": "n03",
+   "question": "Do weighted blankets help you sleep?",
+   "why": "Weighted blankets are not mentioned."
+  },
+  {
+   "id": "n04",
+   "question": "What causes nightmares in adults?",
+   "why": "Nightmares are not mentioned; dreaming is only linked to REM sleep."
+  },
+  {
+   "id": "n05",
+   "question": "How much does a sleep study cost?",
+   "why": "Sleep studies are described but no price is given."
+  },
+  {
+   "id": "n06",
+   "question": "Does white noise help you fall asleep?",
+   "why": "White noise is not mentioned."
+  },
+  {
+   "id": "n07",
+   "question": "Is taping your mouth shut at night a good way to stop snoring?",
+   "why": "Mouth taping is not mentioned."
+  },
+  {
+   "id": "n08",
+   "question": "Does taking ashwagandha improve your sleep?",
+   "why": "Ashwagandha is not mentioned."
+  },
+  {
+   "id": "n09",
+   "question": "How do I fix a leaking kitchen tap?",
+   "why": "Off topic."
+  },
+  {
+   "id": "n10",
+   "question": "What is a good recipe for tomato soup?",
+   "why": "Off topic."
+  },
+  {
+   "id": "n11",
+   "question": "How do I reset a forgotten email password?",
+   "why": "Off topic."
+  },
+  {
+   "id": "n12",
+   "question": "Who won the last football World Cup?",
+   "why": "Off topic."
+  }
+ ],
+ "dev": [
+  {
+   "id": "d01",
+   "question": "Is magnesium any good for insomnia?",
+   "expected": [
+    "complementary-23"
+   ],
+   "answer_points": [
+    "There is very little research on it",
+    "Study results are low quality or conflicting"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "d02",
+   "question": "Can valerian root help with insomnia?",
+   "expected": [
+    "complementary-33"
+   ],
+   "answer_points": [
+    "Its value for insomnia has not been demonstrated"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "d03",
+   "question": "Why might my asthma flare up in the small hours?",
+   "expected": [
+    "sleep-why-important-05"
+   ],
+   "answer_points": [
+    "Asthma symptoms are usually worse during early morning sleep",
+    "Breathing is less deep during sleep"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "d04",
+   "question": "What happens to blood pressure and heart rate during sleep?",
+   "expected": [
+    "sleep-why-important-02"
+   ],
+   "answer_points": [
+    "They fall during non-REM sleep",
+    "They rise during REM sleep and waking"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "d05",
+   "question": "What is that bright lamp treatment for resetting sleep times?",
+   "expected": [
+    "insomnia-treatment-11"
+   ],
+   "answer_points": [
+    "Light therapy uses a light box at a planned time each day"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "d06",
+   "question": "Do scented plant oils help people doze off?",
+   "expected": [
+    "complementary-34"
+   ],
+   "answer_points": [
+    "Aromatherapy may improve sleep quality, but better studies are needed"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "d07",
+   "question": "Does CBD work for sleep problems?",
+   "expected": [
+    "complementary-36"
+   ],
+   "answer_points": [
+    "There is not enough evidence to support it for any sleep disorder"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "d08",
+   "question": "Is there a gadget worn on the arm that tracks how I rest?",
+   "expected": [
+    "insomnia-diagnosis-05"
+   ],
+   "answer_points": [
+    "Actigraphy uses a small motion sensor on the wrist for 3 to 14 days"
+   ],
+   "style": "different_words"
+  },
+  {
+   "id": "d09",
+   "question": "How should I set up bedtime for my child?",
+   "expected": [
+    "deprivation-habits-01"
+   ],
+   "answer_points": [
+    "Have a set bedtime and bedtime routine",
+    "Do not use the bedroom for punishment"
+   ],
+   "style": "plain"
+  },
+  {
+   "id": "d10",
+   "question": "Does getting shut-eye help me remember what I studied?",
+   "expected": [
+    "sleep-why-important-06",
+    "deprivation-effects-06",
+    "cdc-about-03"
+   ],
+   "answer_points": [
+    "Sleep helps with memory"
+   ],
+   "style": "different_words"
+  }
+ ],
+ "dev_no_answer": [
+  {
+   "id": "e01",
+   "question": "Which type of mattress is best for back pain?",
+   "why": "Mattresses and back pain are not discussed."
+  },
+  {
+   "id": "e02",
+   "question": "How can I learn to have lucid dreams?",
+   "why": "Lucid dreaming is not mentioned."
+  },
+  {
+   "id": "e03",
+   "question": "Why does my body jerk just as I'm dropping off?",
+   "why": "Sudden jerks at sleep onset are not mentioned."
+  },
+  {
+   "id": "e04",
+   "question": "What is the longest anyone has stayed awake?",
+   "why": "No record for staying awake is given."
+  },
+  {
+   "id": "e05",
+   "question": "Does wearing socks to bed help?",
+   "why": "Socks and foot warming are not mentioned."
+  },
+  {
+   "id": "e06",
+   "question": "Why do I drool on my pillow?",
+   "why": "Drooling is not mentioned."
+  },
+  {
+   "id": "e07",
+   "question": "How do I get rid of hiccups?",
+   "why": "Hiccups are not mentioned."
+  },
+  {
+   "id": "e08",
+   "question": "How often should I change the oil in my car?",
+   "why": "Off topic."
+  },
+  {
+   "id": "e09",
+   "question": "What is the capital of Australia?",
+   "why": "Off topic."
+  },
+  {
+   "id": "e10",
+   "question": "How do I grow basil indoors?",
+   "why": "Off topic."
+  }
+ ]
+}
