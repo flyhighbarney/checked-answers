@@ -1,0 +1,54 @@
+{
+  "checked_on": "2026-12-30",
+  "publishers": {
+    "NHLBI": {
+      "name": "National Heart, Lung, and Blood Institute",
+      "terms_url": "https://www.nhlbi.nih.gov/about/contact/trademark-branding-and-logo",
+      "terms_quote": "Unless noted otherwise, information posted on the NHLBI website within the nhlbi.nih.gov domain is in the public domain.",
+      "credit": "Source: National Heart, Lung, and Blood Institute; National Institutes of Health; U.S. Department of Health and Human Services."
+    },
+    "CDC": {
+      "name": "Centers for Disease Control and Prevention",
+      "terms_url": "https://www.cdc.gov/other/agencymaterials.html",
+      "terms_quote": "Most of the information on the CDC and ATSDR websites is not subject to copyright, is in the public domain,",
+      "credit": "Source: CDC. Use here does not imply endorsement by CDC, ATSDR, HHS or the U.S. Government. The material is available on the agency website for no charge."
+    },
+    "NCCIH": {
+      "name": "National Center for Complementary and Integrative Health",
+      "terms_url": "https://www.nccih.nih.gov/tools/privacy",
+      "terms_quote": "Text on the NCCIH website is not copyrighted and is in the public domain.",
+      "credit": "Source: National Center for Complementary and Integrative Health."
+    }
+  },
+  "pages": [
+    {"id": "sleep-how-works", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep"},
+    {"id": "sleep-wake-cycle", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle"},
+    {"id": "sleep-stages", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"},
+    {"id": "sleep-why-important", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important"},
+    {"id": "sleep-how-much", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep/how-much-sleep"},
+    {"id": "apnea-what", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea"},
+    {"id": "apnea-causes", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/causes-and-risk-factors"},
+    {"id": "apnea-symptoms", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"},
+    {"id": "apnea-diagnosis", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/diagnosis"},
+    {"id": "apnea-treatment", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/treatment"},
+    {"id": "apnea-living", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-apnea/living-with"},
+    {"id": "insomnia-what", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia"},
+    {"id": "insomnia-causes", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia/causes"},
+    {"id": "insomnia-symptoms", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia/symptoms"},
+    {"id": "insomnia-diagnosis", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia/diagnosis"},
+    {"id": "insomnia-treatment", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia/treatment"},
+    {"id": "insomnia-living", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/insomnia/living-with"},
+    {"id": "deprivation-what", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation"},
+    {"id": "deprivation-habits", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"},
+    {"id": "deprivation-effects", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects"},
+    {"id": "deprivation-how-much", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/how-much-sleep"},
+    {"id": "narcolepsy", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/narcolepsy"},
+    {"id": "circadian", "publisher": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"},
+    {"id": "cdc-about", "publisher": "CDC", "url": "https://www.cdc.gov/sleep/about/index.html"},
+    {"id": "cdc-adults", "publisher": "CDC", "url": "https://www.cdc.gov/sleep/data-research/facts-stats/adults-sleep-facts-and-stats.html"},
+    {"id": "cdc-children", "publisher": "CDC", "url": "https://www.cdc.gov/sleep/data-research/facts-stats/children-sleep-facts-and-stats.html"},
+    {"id": "melatonin", "publisher": "NCCIH", "url": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"},
+    {"id": "complementary", "publisher": "NCCIH", "url": "https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches"},
+    {"id": "mind-body", "publisher": "NCCIH", "url": "https://www.nccih.nih.gov/health/tips/things-to-know-about-mind-and-body-practices-for-sleep-disorders"}
+  ]
+}

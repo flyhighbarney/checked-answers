@@ -1,0 +1,12 @@
+.venv/
+.env
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+web/dist/
+data/raw/
+data/index/
+*.db
+*.log

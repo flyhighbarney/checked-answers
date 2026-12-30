@@ -1,0 +1,13 @@
+# Direct dependencies. requirements.txt is the pinned, tested set.
+torch
+sentence-transformers
+fastapi
+uvicorn
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+pinecone
+beautifulsoup4
+httpx
+rank-bm25
+pytest
