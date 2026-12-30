@@ -12,6 +12,7 @@ def test_every_cited_source_was_in_the_search_results(make_client):
     data = client.post("/answer", json=QUESTION).json()
     found = client.post("/search", json=QUESTION).json()["hits"]
     assert data["status"] == "answered" and data["review_state"] == "none"
+    assert data["answer"].endswith("[1][3]")  # one link per source on the page
     assert [s["passage"]["id"] for s in data["sources"]] == [found[i]["passage"]["id"] for i in (1, 0, 2)]
     assert {s["passage"]["id"] for s in data["sources"]} <= {h["passage"]["id"] for h in found}
 

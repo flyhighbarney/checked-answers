@@ -98,6 +98,8 @@ def check_reply(text: str, found: list[Hit]) -> Draft:
     cited = read_citations(text)
     if not cited or any(not 1 <= n <= len(found) for n in cited):
         return not_sure("bad_citation")
+    text = re.sub(r"\[(\d+(?:\s*,\s*\d+)+)\]",
+                  lambda m: "".join(f"[{n.strip()}]" for n in m[1].split(",")), text)
     return Draft("answered", text, cited=cited)
 
 

@@ -24,8 +24,9 @@ class Settings(BaseSettings):
     ollama_model: str = "qwen3:4b"
 
     top_k: int = 5
-    # Below this similarity the app says "I'm not sure". Chosen on the dev questions only.
-    min_score: float = 0.0
+    # Below this similarity the app says "I'm not sure". Chosen on the dev questions only,
+    # by evaluation/choose_threshold.py. It stops off-topic questions, not near misses.
+    min_score: float = 0.34
 
 
 settings = Settings()

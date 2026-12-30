@@ -30,7 +30,11 @@ def passage_text(passage: Passage) -> str:
 def get_encoder(model_name: str, cache_dir: str):
     from sentence_transformers import SentenceTransformer
 
-    return SentenceTransformer(model_name, cache_folder=cache_dir, device="cpu")
+    options = {"cache_folder": cache_dir, "device": "cpu"}
+    try:  # use the saved copy, without contacting the internet
+        return SentenceTransformer(model_name, local_files_only=True, **options)
+    except OSError:  # first run: download it
+        return SentenceTransformer(model_name, **options)
 
 
 def build_backend(settings: Settings, passages: list[Passage]) -> SearchBackend:
