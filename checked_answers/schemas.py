@@ -101,3 +101,42 @@ class Dashboard(BaseModel):
     search_results: list[SearchMethodResult]  # saved evaluation run, empty if not run
     prompt_results: list[PromptResult]  # saved evaluation run, empty if not run
     notice: str = NOTICE
+
+
+class AssistantRequest(BaseModel):
+    request: str = Field(min_length=3, max_length=500)
+
+
+class ToolCallReport(BaseModel):
+    tool: str
+    arguments: object
+    ok: bool
+    result: dict
+    action_id: int | None = None
+
+
+class AssistantResponse(BaseModel):
+    text: str  # written by the model and NOT checked against sources
+    calls: list[ToolCallReport]
+    stopped: bool
+    notice: str = NOTICE
+
+
+class Action(BaseModel):
+    id: int
+    tool: str
+    arguments: dict
+    request: str
+    status: Literal["proposed", "approved", "rejected"]
+    created_at: datetime
+    decided_at: datetime | None
+
+
+class ToolLogEntry(BaseModel):
+    id: int
+    event: str
+    tool: str
+    arguments: str
+    detail: str
+    action_id: int | None
+    created_at: datetime

@@ -1,4 +1,5 @@
 .venv/
+.venv-llm/
 .env
 .cache/
 __pycache__/

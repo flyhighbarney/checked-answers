@@ -9,14 +9,17 @@ from fastapi.staticfiles import StaticFiles
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from .answering import ChatModel, OllamaModel, draft_answer
+from .answering import ChatModel, ModelOffline, OllamaModel, draft_answer
+from .assistant import run_assistant
 from .config import ROOT, Settings, settings as default_settings
-from .db import AnswerRow, DecisionRow, make_sessions
+from .db import ActionRow, AnswerRow, DecisionRow, ToolLogRow, make_sessions
+from .local_model import TransformersModel
 from .privacy import has_contact_details
-from .schemas import (AnswerRequest, AnswerResponse, Dashboard, Decision, Hit, ReviewRequest, ReviewState,
-                      SearchRequest, SearchResponse)
+from .schemas import (Action, AnswerRequest, AnswerResponse, AssistantRequest, AssistantResponse, Dashboard,
+                      Decision, Hit, ReviewRequest, ReviewState, SearchRequest, SearchResponse, ToolLogEntry)
 from .search import SearchBackend, build_backend, load_passages
 from .search.keyword import KeywordSearch
+from .tools import Context, ToolError, decide
 
 RESULTS = ROOT / "evaluation" / "results"
 WEB = ROOT / "web" / "dist"
@@ -36,6 +39,12 @@ def read_results(name: str, key: str) -> list:
     return json.loads(path.read_text(encoding="utf-8"))[key] if path.exists() else []
 
 
+def build_model(config: Settings):
+    if config.model_backend == "transformers":
+        return TransformersModel(config.hf_model, str(config.model_cache / "hf" / "hub"))
+    return OllamaModel(config.ollama_url, config.ollama_model)
+
+
 def create_app(config: Settings = default_settings, search: SearchBackend | None = None,
                model: ChatModel | None = None, web_dir: Path = WEB) -> FastAPI:
     @asynccontextmanager
@@ -44,7 +53,7 @@ def create_app(config: Settings = default_settings, search: SearchBackend | None
         app.state.passages = passages
         app.state.search = search or build_backend(config, passages)
         app.state.keyword = KeywordSearch(passages)
-        app.state.model = model or OllamaModel(config.ollama_url, config.ollama_model)
+        app.state.model = model or build_model(config)
         app.state.sessions = make_sessions(config.database_url)
         yield
         app.state.sessions.kw["bind"].dispose()
@@ -117,6 +126,48 @@ def create_app(config: Settings = default_settings, search: SearchBackend | None
         get_row(session, answer_id)
         rows = session.scalars(select(DecisionRow).where(DecisionRow.answer_id == answer_id).order_by(DecisionRow.id))
         return [Decision.model_validate(row, from_attributes=True) for row in rows]
+
+    @app.post("/assistant")
+    def assistant(body: AssistantRequest, request: Request, session: Session = Depends(db)) -> AssistantResponse:
+        refuse_contact_details(body.request)
+        state = request.app.state
+        context = Context(session, state.search, {p.id: p for p in state.passages})
+        try:
+            run = run_assistant(body.request, state.model, context)
+        except ModelOffline:
+            raise HTTPException(503, "The model cannot be reached. Proposals already saved are still waiting.")
+        return AssistantResponse.model_validate(run, from_attributes=True)
+
+    @app.get("/actions")
+    def actions(status: str | None = None, session: Session = Depends(db)) -> list[Action]:
+        query = select(ActionRow).order_by(ActionRow.id.desc()).limit(200)
+        if status:
+            query = query.where(ActionRow.status == status)
+        return [Action.model_validate(row, from_attributes=True) for row in session.scalars(query)]
+
+    def decision(session: Session, action_id: int, approve: bool) -> Action:
+        try:
+            row = decide(session, action_id, approve)
+        except LookupError as error:
+            raise HTTPException(404, str(error))
+        except ToolError as error:
+            session.rollback()
+            raise HTTPException(409, str(error))
+        return Action.model_validate(row, from_attributes=True)
+
+    # A JSON body is required so that a form on another web site cannot approve anything.
+    @app.post("/actions/{action_id}/approve")
+    def approve(action_id: int, body: dict, session: Session = Depends(db)) -> Action:
+        return decision(session, action_id, True)
+
+    @app.post("/actions/{action_id}/reject")
+    def reject(action_id: int, body: dict, session: Session = Depends(db)) -> Action:
+        return decision(session, action_id, False)
+
+    @app.get("/tool-log")
+    def tool_log(session: Session = Depends(db)) -> list[ToolLogEntry]:
+        rows = session.scalars(select(ToolLogRow).order_by(ToolLogRow.id.desc()).limit(200))
+        return [ToolLogEntry.model_validate(row, from_attributes=True) for row in rows]
 
     @app.get("/dashboard")
     def dashboard(session: Session = Depends(db)) -> Dashboard:

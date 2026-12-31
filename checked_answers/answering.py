@@ -39,23 +39,51 @@ class ChatModel(Protocol):
     def ready(self) -> bool: ...
 
 
+@dataclass
+class ToolCall:
+    name: str
+    arguments: object  # checked against the tool's types before anything runs
+
+
+@dataclass
+class Reply:
+    content: str
+    tool_calls: list[ToolCall] = field(default_factory=list)
+
+
+class ToolModel(Protocol):
+    name: str
+
+    def chat(self, messages: list[dict], tools: list[dict]) -> Reply: ...
+
+
 class OllamaModel:
     def __init__(self, url: str, name: str, timeout: float = 120):
         self.name = name
         self.client = httpx.Client(base_url=url, timeout=timeout, trust_env=False)
 
-    def reply(self, system: str, user: str) -> str:
+    def _message(self, messages: list[dict], **extra) -> dict:
         body = {
-            "model": self.name, "stream": False, "think": False,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            "options": {"temperature": 0, "seed": 7, "num_ctx": 4096, "num_predict": 400},
+            "model": self.name, "stream": False, "think": False, "messages": messages,
+            "options": {"temperature": 0, "seed": 7, "num_ctx": 4096, "num_predict": 400}, **extra,
         }
         try:
             response = self.client.post("/api/chat", json=body)
             response.raise_for_status()
-            return response.json()["message"]["content"]
-        except (httpx.HTTPError, KeyError, ValueError) as error:
+            message = response.json()["message"]
+            message["content"]  # must be there
+            return message
+        except (httpx.HTTPError, KeyError, TypeError, ValueError) as error:
             raise ModelOffline(str(error)) from error
+
+    def reply(self, system: str, user: str) -> str:
+        return self._message([{"role": "system", "content": system}, {"role": "user", "content": user}])["content"]
+
+    def chat(self, messages: list[dict], tools: list[dict]) -> Reply:
+        message = self._message(messages, tools=tools)
+        calls = [ToolCall(str(c.get("function", {}).get("name")), c.get("function", {}).get("arguments", {}))
+                 for c in message.get("tool_calls") or []]
+        return Reply(message["content"], calls)
 
     def ready(self) -> bool:
         try:

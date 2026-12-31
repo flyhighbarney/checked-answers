@@ -44,6 +44,34 @@ class DecisionRow(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
 
+class ActionRow(Base):
+    """A change a model asked for. It happens only if a person approves it."""
+
+    __tablename__ = "actions"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    tool: Mapped[str] = mapped_column(String(60))
+    arguments: Mapped[dict] = mapped_column(JSON)
+    request: Mapped[str] = mapped_column(Text)  # what the person asked the helper
+    status: Mapped[str] = mapped_column(String(20), index=True)  # proposed, approved, rejected
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+    decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class ToolLogRow(Base):
+    """One row per tool call and per decision. Rows are only ever added."""
+
+    __tablename__ = "tool_log"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    event: Mapped[str] = mapped_column(String(20))  # read, proposed, refused, approved, rejected
+    tool: Mapped[str] = mapped_column(String(60))
+    arguments: Mapped[str] = mapped_column(Text)
+    detail: Mapped[str] = mapped_column(Text)
+    action_id: Mapped[int | None] = mapped_column(index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+
 def make_sessions(url: str) -> sessionmaker:
     options: dict = {}
     if url.startswith("postgresql://"):

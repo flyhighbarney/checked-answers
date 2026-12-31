@@ -20,6 +20,8 @@ class Settings(BaseSettings):
     pinecone_api_key: str = ""
     pinecone_index: str = "checked-answers"
 
+    model_backend: str = "ollama"  # "ollama", or "transformers" (see local_model.py)
+    hf_model: str = "Qwen/Qwen3-4B"
     ollama_url: str = "http://127.0.0.1:11434"
     ollama_model: str = "qwen3:4b"
 

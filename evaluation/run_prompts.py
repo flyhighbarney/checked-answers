@@ -21,7 +21,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from checked_answers.answering import OllamaModel, draft_answer  # noqa: E402
+from checked_answers.answering import draft_answer  # noqa: E402
+from checked_answers.api import build_model  # noqa: E402
 from checked_answers.config import settings  # noqa: E402
 from checked_answers.search import build_backend, load_passages  # noqa: E402
 
@@ -45,9 +46,9 @@ def read_answers() -> list[dict]:
 
 
 def ask_all() -> None:
-    model = OllamaModel(settings.ollama_url, settings.ollama_model)
+    model = build_model(settings)
     if not model.ready():
-        sys.exit(f"Ollama is not reachable at {settings.ollama_url}, or {settings.ollama_model} is not installed.")
+        sys.exit(f"The model is not available ({settings.model_backend}: {model.name}).")
     search = build_backend(settings, load_passages(settings.passages_path))
     done = {(r["id"], r["prompt"]) for r in read_answers()}
     RESULTS.mkdir(parents=True, exist_ok=True)
