@@ -21,7 +21,7 @@ It finds passages by meaning in 29 public pages, answers only from those passage
 | MCP server (read tools only, local stdio) | Works with the official SDK's client, including as a separate process. **Not tried with a desktop MCP app** |
 | Pinecone | Code is ready and tested with a stand-in. **Never run against the real service** |
 | PostgreSQL | Supported in the code, **not tested** |
-| Dockerfile and GitHub Actions | Written, **never run** |
+| Dockerfile and GitHub Actions | On December 31, 2026, GitHub Actions passed the Python tests, the web tests and build, and `docker build`. The image has **not been run** |
 
 ## Measured search results
 

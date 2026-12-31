@@ -1,6 +1,6 @@
 # Checked Answers
 
-**Status, December 31, 2026:** Search, web page, review, typed tools with approval, an MCP server and tests work on one computer. Written answers and tool choice have not been measured with a real model. Pinecone, PostgreSQL, Docker and GitHub Actions have code but have not been run. Nothing is published. Working name.
+**Status, December 31, 2026:** Search, web page, review, typed tools with approval, an MCP server and tests work on one computer. Written answers and tool choice have not been measured with a real model. GitHub Actions passed the tests and `docker build`; the image has not been run. Pinecone and PostgreSQL have code but have not been run. The code is public on GitHub; there is no live site. Working name.
 
 ## Problem
 People ask AI about sleep and health, and it can sound sure when it is wrong. The team running it often cannot tell which answers were bad, or whether a change made it better.
@@ -37,7 +37,7 @@ The live demo needs a free host. A local model may not run there, so the public 
 | 3 | `POST /answer` with sources and "I'm not sure" | Code and tests done. Not run with the real model |
 | 4 | Vue app, review page, SQL record | Done with SQLite |
 | 5 | Dashboard and prompt A/B test | Dashboard done. Prompt test not run |
-| 6 | Docker, GitHub Actions, demo, README | README done. Docker and Actions written, never run. No demo site |
+| 6 | Docker, GitHub Actions, demo, README | README done. GitHub Actions passes, including `docker build`; the image has not been run. No demo site |
 
 Steps 1 and 2 make a small working version on their own.
 
