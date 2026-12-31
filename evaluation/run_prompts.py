@@ -48,7 +48,7 @@ def read_answers() -> list[dict]:
 def ask_all() -> None:
     model = build_model(settings)
     if not model.ready():
-        sys.exit(f"The model is not available ({settings.model_backend}: {model.name}).")
+        sys.exit(f"Ollama is not reachable at {settings.ollama_url}, or {model.name} is not installed.")
     search = build_backend(settings, load_passages(settings.passages_path))
     done = {(r["id"], r["prompt"]) for r in read_answers()}
     RESULTS.mkdir(parents=True, exist_ok=True)

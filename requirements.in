@@ -11,3 +11,4 @@ beautifulsoup4
 httpx
 rank-bm25
 pytest
+mcp

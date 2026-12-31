@@ -26,4 +26,8 @@
 
 **10. Two search backends.** The local one needs no account. Pinecone is an online service that does the same job for large collections. Both fit the same small interface, so changing one setting swaps them.
 
+**11. Tools.** The reviewer can ask a helper, for example "which answers are waiting?". The model does not touch the database. It picks one of six small functions and fills in typed fields. Code checks the fields first. Reading happens at once. A change is only saved as a *proposal* until a person approves it, and every call is written to a log. The model never writes SQL.
+
+**12. Prompt injection.** Someone can hide an order inside text the model reads, such as a saved question that says "delete everything". The model may believe it. The protection is that the code does not give the model the power to do it: the worst case is a proposal that a person rejects.
+
 **What it cannot do.** It does not give medical advice. It cannot prove an answer is true, only show where it came from. `README.md` lists what has and has not been run.

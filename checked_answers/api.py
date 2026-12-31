@@ -13,7 +13,6 @@ from .answering import ChatModel, ModelOffline, OllamaModel, draft_answer
 from .assistant import run_assistant
 from .config import ROOT, Settings, settings as default_settings
 from .db import ActionRow, AnswerRow, DecisionRow, ToolLogRow, make_sessions
-from .local_model import TransformersModel
 from .privacy import has_contact_details
 from .schemas import (Action, AnswerRequest, AnswerResponse, AssistantRequest, AssistantResponse, Dashboard,
                       Decision, Hit, ReviewRequest, ReviewState, SearchRequest, SearchResponse, ToolLogEntry)
@@ -40,8 +39,6 @@ def read_results(name: str, key: str) -> list:
 
 
 def build_model(config: Settings):
-    if config.model_backend == "transformers":
-        return TransformersModel(config.hf_model, str(config.model_cache / "hf" / "hub"))
     return OllamaModel(config.ollama_url, config.ollama_model)
 
 

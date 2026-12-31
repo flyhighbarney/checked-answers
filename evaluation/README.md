@@ -6,7 +6,9 @@
 | `check_questions.py` | Checks the counts and passage ids |
 | `run_search.py` | Meaning against keyword, saved in `results/search.json` |
 | `choose_threshold.py` | Chooses the "not sure" cut-off on the development questions only, saved in `results/threshold.json` |
-| `run_prompts.py` | Prompt A against prompt B with the local model. **Not run yet** |
+| `run_prompts.py` | Prompt A against prompt B with the local model. **Not measured** |
+| `model_cases.json`, `run_tools.py` | Tool choice and planted text with the local model. **Not measured** |
+| `measure.py` | Runs `run_prompts.py`, then `run_tools.py` |
 
 **Order of work.** The questions were written from the passages by an AI model that had no access to search results, then checked against the text and committed. The first search run came after that commit. The git history shows this.
 

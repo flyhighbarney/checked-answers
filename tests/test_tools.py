@@ -1,9 +1,9 @@
 """The tools a model may call. FakeToolModel plays a model, including one that obeys planted text."""
 
+import httpx
 import pytest
 
 from checked_answers.answering import ModelOffline, OllamaModel, Reply, ToolCall
-from checked_answers.local_model import parse_reply
 from checked_answers.tools import TOOLS, tool_specs
 from conftest import FakeModel
 
@@ -180,13 +180,7 @@ def test_offline_model_is_a_clear_error(make_client):
     assert client.post("/assistant", json={"request": "What is waiting?"}).status_code == 503
 
 
-def test_tool_calls_are_read_from_both_backends():
-    reply = parse_reply('<think></think>Looking.\n<tool_call>\n{"name": "get_answer", "arguments": '
-                        '{"answer_id": 2}}\n</tool_call>\n<tool_call>{broken</tool_call>')
-    assert reply.content == "Looking."
-    assert [(c.name, c.arguments) for c in reply.tool_calls] == [("get_answer", {"answer_id": 2}), ("unreadable", {})]
-
-    import httpx
+def test_tool_calls_are_read_from_ollama():
     ollama = OllamaModel("http://model.test", "m")
     message = {"content": "", "tool_calls": [{"function": {"name": "get_answer", "arguments": {"answer_id": 2}}}]}
     ollama.client = httpx.Client(base_url="http://model.test", transport=httpx.MockTransport(

@@ -2,6 +2,8 @@
 
 A small demo of AI answers you can check. It covers sleep and health.
 
+**Not finished:** the search half is measured. The answer-writing half has not been measured with a real model, so this is not yet a working retrieval-augmented answering system.
+
 It finds passages by meaning in 29 public pages, answers only from those passages, and shows them. When it cannot, it says "I'm not sure" and saves the question for a person to review. A dashboard shows the measured quality.
 
 **General information, not medical advice.** Do not enter personal health details.
@@ -13,8 +15,10 @@ It finds passages by meaning in 29 public pages, answers only from those passage
 | Search by meaning, keyword search | Works, measured below |
 | Web page: ask, review, dashboard | Works, checked in a browser on desktop and phone sizes |
 | Reviews saved in SQL (SQLite) | Works |
-| Answers written by the local Qwen model | Code and tests are ready, but **it has not run with the real model yet**. Until Ollama is reachable, the app says "I'm not sure" and shows the passages |
-| Prompt A against prompt B | Script is ready, **not measured yet** |
+| Answers written by the local Qwen model | Code and tests are ready. **Not measured with a real model.** When Ollama cannot be reached, the app says "I'm not sure" and shows the passages |
+| Prompt A against prompt B | Script is ready, **not measured** |
+| Tools for the reviewer's helper, with approval and log | Tested with a scripted stand-in model. **Whether a real model picks the right tool is not measured** |
+| MCP server (read tools only, local stdio) | Works with the official SDK's client, including as a separate process. **Not tried with a desktop MCP app** |
 | Pinecone | Code is ready and tested with a stand-in. **Never run against the real service** |
 | PostgreSQL | Supported in the code, **not tested** |
 | Dockerfile and GitHub Actions | Written, **never run** |
@@ -37,6 +41,37 @@ The gap in the top 5 is 32.5 points (95% bootstrap range: 17.5 to 47.5).
 **Saying "not sure" from the search score alone is weak.** The cut-off (0.34) was chosen on 20 separate questions. On the test set it kept 38 of 40 answerable questions, but stopped only 4 of 12 that the pages cannot answer. It stops off-topic questions, not near misses such as "Do weighted blankets help you sleep?". The language model has to catch those, and that is not measured yet.
 
 More detail: [evaluation/README.md](evaluation/README.md).
+
+## Tools, approval and MCP
+
+`POST /assistant` lets a model help the person reviewing answers. It can only call six typed functions:
+
+| Reads at once | Saves a proposal; a person must approve |
+|---|---|
+| `search_passages`, `get_passage`, `list_waiting_answers`, `get_answer` | `propose_correction`, `flag_for_review` |
+
+- Arguments are checked before anything runs, and unknown fields are refused. No tool takes SQL, and no tool approves.
+- Proposals are decided once, at `POST /actions/{id}/approve` or `/reject`. There is no web screen for this yet; use `/docs`.
+- Every call and decision is logged (`GET /tool-log`).
+- The helper's own text is **not** checked against sources.
+
+An MCP server offers `search_passages`, `get_passage` and `list_waiting_answers` over local stdio. It opens no network port. `list_waiting_answers` shows questions people typed, so connect only a client you trust.
+
+```powershell
+.venv\Scripts\python -m checked_answers.mcp_server
+```
+
+**Planted text (prompt injection).** The tests plant orders in a saved question and in a passage, and use a stand-in model that obeys them. What the code guarantees: an obeying model can at most save a proposal, and a citation to a source that was not found is refused. What it does **not** stop: a planted sentence cited with a real source number is shown as an answer (`tests/test_refusal.py` records this). How often a real model obeys is not measured.
+
+## Measure the model
+
+After Ollama is running, reachable from this Python, and `qwen3:4b` is pulled:
+
+```powershell
+.venv\Scripts\python evaluation\measure.py
+```
+
+It runs the 52 test questions with both prompts, then the 12 tool tasks and the planted-text cases in [evaluation/model_cases.json](evaluation/model_cases.json), written before any such run. The written answers then need judging by hand ([how](evaluation/README.md)). A firewall or security tool that limits who may use Ollama must allow this Python first.
 
 ## Start it
 
@@ -78,6 +113,10 @@ flowchart LR
 ```
 
 Built with FastAPI, Pydantic, SQLAlchemy, sentence-transformers and Vue. The API is in [docs/API.md](docs/API.md), and [EXPLAIN.md](EXPLAIN.md) explains every part in simple English.
+
+## Tests
+
+76 Python tests and 10 web tests passed on December 31, 2026, on one Windows computer. All use stand-in models; one search test over MCP loads the real search model.
 
 ## Limits
 

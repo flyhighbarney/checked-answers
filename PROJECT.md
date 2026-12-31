@@ -1,6 +1,6 @@
 # Checked Answers
 
-**Status, December 30, 2026:** Search, web page, review and tests work on one computer. The local Qwen model, Pinecone, PostgreSQL, Docker and GitHub Actions have code but have not been run. Nothing is published. Working name.
+**Status, December 31, 2026:** Search, web page, review, typed tools with approval, an MCP server and tests work on one computer. Written answers and tool choice have not been measured with a real model. Pinecone, PostgreSQL, Docker and GitHub Actions have code but have not been run. Nothing is published. Working name.
 
 ## Problem
 People ask AI about sleep and health, and it can sound sure when it is wrong. The team running it often cannot tell which answers were bad, or whether a change made it better.
