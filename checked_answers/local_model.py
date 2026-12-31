@@ -6,6 +6,7 @@ measured here are not results for Ollama.
 """
 
 import json
+import os
 import re
 
 from .answering import ModelOffline, Reply, ToolCall
@@ -34,6 +35,8 @@ class TransformersModel:
         if self._model is not None:
             return
         try:
+            # Do not fetch and run extra compiled code from the Hugging Face Hub.
+            os.environ.setdefault("USE_HUB_KERNELS", "NO")
             import torch
             from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
