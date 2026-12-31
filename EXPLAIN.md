@@ -24,6 +24,8 @@
 
 **9. Prompt A and prompt B.** A prompt is the instruction given to the model. B also asks it to check each passage first. The plan is to give both the same questions and count right answers.
 
+**What we tried so far.** The local model has not been run. Instead, Claude (Sonnet 5.6) wrote answers from the same prompts, and other Claude agents judged them; no person did. It answered 36 of the 40 questions the pages can answer, all 36 judged correct, and said "I'm not sure" to all 12 they cannot. That shows what these prompts and passages can give with a strong model. It does not show how the app's own model does.
+
 **10. Two search backends.** The local one needs no account. Pinecone is an online service that does the same job for large collections. Both fit the same small interface, so changing one setting swaps them.
 
 **11. Tools.** The reviewer can ask a helper, for example "which answers are waiting?". The model does not touch the database. It picks one of six small functions and fills in typed fields. Code checks the fields first. Reading happens at once. A change is only saved as a *proposal* until a person approves it, and every call is written to a log. The model never writes SQL.

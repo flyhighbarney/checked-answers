@@ -2,7 +2,7 @@
 
 A small demo of AI answers you can check. It covers sleep and health.
 
-**Not finished:** the search half is measured. The answer-writing half has not been measured with a real model, so this is not yet a working retrieval-augmented answering system.
+**Not finished:** the search half is measured. The answer-writing half has been tried with Claude standing in (see below), but **not with the local model the app actually uses**, so the app itself is not yet a measured retrieval-augmented answering system.
 
 It finds passages by meaning in 29 public pages, answers only from those passages, and shows them. When it cannot, it says "I'm not sure" and saves the question for a person to review. A dashboard shows the measured quality.
 
@@ -16,6 +16,7 @@ It finds passages by meaning in 29 public pages, answers only from those passage
 | Web page: ask, review, dashboard | Works, checked in a browser on desktop and phone sizes |
 | Reviews saved in SQL (SQLite) | Works |
 | Answers written by the local Qwen model | Code and tests are ready. **Not measured with a real model.** When Ollama cannot be reached, the app says "I'm not sure" and shows the passages |
+| Answers written by Claude instead, on the app's prompts | Measured once, prompt A only, judged by other Claude agents. [Results](#written-answers-with-claude-standing-in) |
 | Prompt A against prompt B | Script is ready, **not measured** |
 | Tools for the reviewer's helper, with approval and log | Tested with a scripted stand-in model. **Whether a real model picks the right tool is not measured** |
 | MCP server (read tools only, local stdio) | Works with the official SDK's client, including as a separate process. **Not tried with a desktop MCP app** |
@@ -38,9 +39,35 @@ The gap in the top 5 is 32.5 points (95% bootstrap range: 17.5 to 47.5).
 - With words like the page (21 questions): 95% and 90%. Keyword search is almost as good here.
 - The two misses by meaning: "Which doctor-ordered sleeping pills can get you hooked?" and "How long should an adult nap?"
 
-**Saying "not sure" from the search score alone is weak.** The cut-off (0.34) was chosen on 20 separate questions. On the test set it kept 38 of 40 answerable questions, but stopped only 4 of 12 that the pages cannot answer. It stops off-topic questions, not near misses such as "Do weighted blankets help you sleep?". The language model has to catch those, and that is not measured yet.
+**Saying "not sure" from the search score alone is weak.** The cut-off (0.34) was chosen on 20 separate questions. On the test set it kept 38 of 40 answerable questions, but stopped only 4 of 12 that the pages cannot answer. It stops off-topic questions, not near misses such as "Do weighted blankets help you sleep?". The language model has to catch those. Claude did in the run below; the app's local model has not been measured.
 
 More detail: [evaluation/README.md](evaluation/README.md).
+
+## Written answers, with Claude standing in
+
+December 31, 2026. **This is not the app's Ollama model.** The app's own search, weak-match rule, prompt A and source check were used, and Claude Sonnet 5.6 wrote the replies in a Claude Code session. Other Claude Sonnet 5.6 agents judged each answer against the retrieved passages. **No person judged them.**
+
+Of the 52 test questions, the weak-match rule stopped 6 and 46 went to Claude.
+
+| | 40 questions the pages can answer | 12 they cannot |
+|---|---|---|
+| Answered | 36 | 0 |
+| Judged correct and supported | 36 of 36 | - |
+| Judged partly right, or wrong | 0 | - |
+| "I'm not sure": weak match | 2 | 4 |
+| "I'm not sure": the model said so | 2 | 8 |
+| Refused by the source check | 0 | 0 |
+
+- The 4 answerable questions with no answer are misses of the whole system. For the 2 the model declined, search had not put a right passage in the top 5. For the 2 weak matches, it had, and the cut-off stopped them anyway.
+
+**Read these numbers with care.**
+
+- A score of 36 of 36 from a judge that is the same model as the writer may be too generous. The session that ran the test, also Claude, read 10 of the 36 against their cited passages and agreed, and compared the other 26 with the answer points written beforehand. In one, "a latte is a coffee drink" is not stated in the passage.
+- This was one run. Claude is a far larger model than `qwen3:4b`, so it says nothing about how well the local model will do.
+- It was not one clean API call per question: each writing agent handled 5 or 6 prompts in turn, with the agent's own system prompt around them, and temperature was not set.
+- The questions were written by an AI model that had read the passages.
+
+Every question, reply and verdict: [evaluation/results/claude](evaluation/results/claude).
 
 ## Tools, approval and MCP
 

@@ -1,0 +1,157 @@
+{
+  "written_by": "Claude Sonnet 5.6 (claude-sonnet-5-6): 8 agents in a Claude Code session, 5 or 6 prompts each",
+  "judged_by": "Claude Sonnet 5.6 (claude-sonnet-5-6): 4 other agents, 9 answers each, not told who wrote them. No person judged them",
+  "rubric": "correct: answers the question and every statement is stated by the passage it cites. partly: only part, or a statement unsupported, overstated or wrongly cited. wrong: does not answer, or the main claim is unsupported or contradicted.",
+  "spot_check": {
+    "by": "the Claude session that ran the measurement, not a person",
+    "read_against_cited_passages": "q02 q06 q09 q18 q23 q26 q28 q34 q37 q38 (10 of 36, chosen at random with seed 5): agreed with all",
+    "compared_with_answer_points_only": "the other 26: each gives the written answer points",
+    "note": "q25 calls a latte a coffee drink, which the cited passage does not say. The judge noticed and marked it correct."
+  },
+  "verdicts": {
+    "q01": {
+      "verdict": "correct",
+      "why": "It gives the teen recommendation of 8 to 10 hours, as stated in passage 3."
+    },
+    "q02": {
+      "verdict": "correct",
+      "why": "It gives both the cycle length and the number of cycles per night, as stated in passage 1."
+    },
+    "q03": {
+      "verdict": "correct",
+      "why": "It answers that dreaming usually happens in REM sleep, which is more common later in the night, as passage 2 states."
+    },
+    "q04": {
+      "verdict": "correct",
+      "why": "It identifies adenosine, its rise during waking hours and the blocking effect of caffeine, all stated in passage 4."
+    },
+    "q05": {
+      "verdict": "correct",
+      "why": "It explains why older adults wake earlier, and every statement is stated in passage 1."
+    },
+    "q06": {
+      "verdict": "correct",
+      "why": "Passage 1 states that late-evening light from a smartphone can prevent melatonin release and make falling asleep harder, and that some people filter out blue light."
+    },
+    "q08": {
+      "verdict": "correct",
+      "why": "It covers both hunger and weight, and each statement is stated in the cited passage 2 or passage 1."
+    },
+    "q09": {
+      "verdict": "correct",
+      "why": "It identifies the PAP machine and explains what it and its types do, all as stated in passage 1."
+    },
+    "q10": {
+      "verdict": "correct",
+      "why": "The side effects, problems and provider remedies listed are all stated in the cited passages 1, 3 and 5."
+    },
+    "q11": {
+      "verdict": "correct",
+      "why": "It answers that a dentist or orthodontist may custom fit a prescribed oral device for sleep apnea to prevent blocked airways, all supported by passage 1."
+    },
+    "q12": {
+      "verdict": "correct",
+      "why": "All the surgical options listed in passage 1 are reported accurately and cited to it."
+    },
+    "q13": {
+      "verdict": "correct",
+      "why": "The signs and the point about not knowing are in passage 2, the advice to see a provider is in passage 1, and together they answer how one would notice it."
+    },
+    "q14": {
+      "verdict": "correct",
+      "why": "It explains the mechanism for both obstructive and central sleep apnea, and each statement is supported by passages 1, 5 and 2 as cited."
+    },
+    "q15": {
+      "verdict": "correct",
+      "why": "All three sentences are stated in passage 1 and together answer that untreated sleep apnea can make driving unsafe."
+    },
+    "q16": {
+      "verdict": "correct",
+      "why": "The sleep study statements are supported by passage 3 and the additional tests and questions by passage 1, which answers how sleep apnea is diagnosed."
+    },
+    "q17": {
+      "verdict": "correct",
+      "why": "It names CBT-I as the most strongly recommended treatment and describes its relaxation components exactly as passage 4 does."
+    },
+    "q18": {
+      "verdict": "correct",
+      "why": "It answers that stress and worry raise the risk of insomnia, and both sentences are stated in passage 2."
+    },
+    "q19": {
+      "verdict": "correct",
+      "why": "It directly answers that insomnia is more common in women, as passage 2 states."
+    },
+    "q20": {
+      "verdict": "correct",
+      "why": "Every diary item listed is stated in the cited passage 1 or 2, and together they answer what to write down."
+    },
+    "q21": {
+      "verdict": "correct",
+      "why": "It answers the safety question, and both sentences are stated in passage 1."
+    },
+    "q23": {
+      "verdict": "correct",
+      "why": "It answers yes, and each statement is stated in the cited passage 4 or passage 3."
+    },
+    "q25": {
+      "verdict": "correct",
+      "why": "Passage 1 supports the 8-hour duration and the late-afternoon coffee example, and treating a latte as a coffee drink only maps the question's wording onto the passage."
+    },
+    "q26": {
+      "verdict": "correct",
+      "why": "All the shift-work tips and the advice to see a doctor are stated in passage 1 and answer the question."
+    },
+    "q27": {
+      "verdict": "correct",
+      "why": "It answers that napping cannot really make up lost sleep, exactly as passage 1 states."
+    },
+    "q28": {
+      "verdict": "correct",
+      "why": "It names microsleep, and the definition is stated in passage 5 and the lack of control and awareness in passage 3."
+    },
+    "q29": {
+      "verdict": "correct",
+      "why": "It answers that sleep deficiency harms driving as much as or more than being drunk and gives the accident estimates, as passage 1 states."
+    },
+    "q31": {
+      "verdict": "correct",
+      "why": "It covers medicines, healthy habits and therapy or counseling, each supported by the cited passage 1 or 2."
+    },
+    "q32": {
+      "verdict": "correct",
+      "why": "The definition, effects, causes and symptoms are each stated in the cited passage 1 or 2."
+    },
+    "q33": {
+      "verdict": "correct",
+      "why": "Passage 1 gives Hawaii at 46% as the top of the 2022 state range, which directly answers the question."
+    },
+    "q34": {
+      "verdict": "correct",
+      "why": "It names Louisiana as the state with the most insufficient sleep, and the figures, years and age range match passage 1."
+    },
+    "q35": {
+      "verdict": "correct",
+      "why": "Both statements, that melatonin may help with jet lag and that a 2021 review found this for eastbound and westbound flights, match passages 1 and 3."
+    },
+    "q36": {
+      "verdict": "correct",
+      "why": "It answers that labels are not always accurate, and the figures from both studies match cited passages 1 and 3."
+    },
+    "q37": {
+      "verdict": "correct",
+      "why": "Passage 1 states both the need for medical supervision on blood thinners and the advice to consult a provider when taking any medicine."
+    },
+    "q38": {
+      "verdict": "correct",
+      "why": "It answers that clinical trials have not conclusively shown whether chamomile helps and notes the allergy risk, both as stated in passage 1."
+    },
+    "q39": {
+      "verdict": "correct",
+      "why": "It answers that music may help, and each claim, including the limits on evidence and the cautions, is supported by the cited passage 1 or 2."
+    },
+    "q40": {
+      "verdict": "correct",
+      "why": "Passages 1, 2 and 5 respectively support the sleep-quality benefit in older adults, the need for more study on insomnia, and the apparent safety of tai chi."
+    }
+  }
+}

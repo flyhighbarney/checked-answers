@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "q01",
+    "question": "How many hours of sleep should a teenager get?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6469,
+    "found": [
+      "cdc-about-02",
+      "deprivation-how-much-01",
+      "sleep-how-much-02",
+      "sleep-how-much-01",
+      "deprivation-how-much-02"
+    ],
+    "code": "8411",
+    "reply": "Teens 13 to 18 years old should sleep 8 to 10 hours per day. [3]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Teens 13 to 18 years old should sleep 8 to 10 hours per day. [3]",
+    "cited": [
+      "sleep-how-much-02"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "How long is one sleep cycle, and how many happen each night?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6875,
+    "found": [
+      "sleep-stages-01",
+      "sleep-how-works-01",
+      "insomnia-diagnosis-01",
+      "deprivation-how-much-02",
+      "sleep-how-much-01"
+    ],
+    "code": "8629",
+    "reply": "A sleep cycle starts over every 80 to 100 minutes. [1] There are usually four to six cycles per night. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "A sleep cycle starts over every 80 to 100 minutes. [1] There are usually four to six cycles per night. [1]",
+    "cited": [
+      "sleep-stages-01"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "In which part of the night's rest do people see vivid stories?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.4444,
+    "found": [
+      "sleep-wake-cycle-04",
+      "sleep-stages-03",
+      "sleep-wake-cycle-06",
+      "sleep-wake-cycle-05",
+      "sleep-stages-01"
+    ],
+    "code": "8402",
+    "reply": "Dreaming usually happens during rapid eye movement (REM) sleep, when your brain is active [2]. You usually have more REM sleep later in the night [2].",
+    "status": "answered",
+    "reason": null,
+    "answer": "Dreaming usually happens during rapid eye movement (REM) sleep, when your brain is active [2]. You usually have more REM sleep later in the night [2].",
+    "cited": [
+      "sleep-stages-03"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What chemical builds up all day and makes me drowsy?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.4922,
+    "found": [
+      "insomnia-treatment-09",
+      "deprivation-habits-03",
+      "sleep-wake-cycle-01",
+      "sleep-wake-cycle-03",
+      "narcolepsy-07"
+    ],
+    "code": "9320",
+    "reply": "A compound called adenosine is linked to your body's need for sleep [4]. While you are awake, the level of adenosine in your brain keeps rising, and this signals a shift toward sleep [4]. Caffeine and certain drugs can interrupt this process by blocking adenosine [4].",
+    "status": "answered",
+    "reason": null,
+    "answer": "A compound called adenosine is linked to your body's need for sleep [4]. While you are awake, the level of adenosine in your brain keeps rising, and this signals a shift toward sleep [4]. Caffeine and certain drugs can interrupt this process by blocking adenosine [4].",
+    "cited": [
+      "sleep-wake-cycle-03"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Why do grandparents tend to wake so early in the morning?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5425,
+    "found": [
+      "sleep-wake-cycle-02",
+      "sleep-why-important-03",
+      "cdc-children-05",
+      "insomnia-causes-03",
+      "cdc-children-06"
+    ],
+    "code": "4111",
+    "reply": "Older adults usually sleep less and wake up earlier. [1] As people age, the rhythm and timing of their body clocks decline, and they lose brain cells that promote sleep. [1] This makes it harder for them to stay asleep. [1] Less physical activity or less time outdoors can also affect the body's daily rhythms. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Older adults usually sleep less and wake up earlier. [1] As people age, the rhythm and timing of their body clocks decline, and they lose brain cells that promote sleep. [1] This makes it harder for them to stay asleep. [1] Less physical activity or less time outdoors can also affect the body's daily rhythms. [1]",
+    "cited": [
+      "sleep-wake-cycle-02"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Can looking at my mobile late in the evening keep me up?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.4387,
+    "found": [
+      "sleep-wake-cycle-06",
+      "deprivation-habits-03",
+      "insomnia-diagnosis-05",
+      "sleep-wake-cycle-01",
+      "sleep-wake-cycle-04"
+    ],
+    "code": "4025",
+    "reply": "Yes, it can. [1] Bright artificial light in the late evening, such as light from a smartphone, can stop your brain from releasing melatonin. [1] This can make it harder to fall asleep. [1] Some people use filters or software to block some of the blue light from these devices. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Yes, it can. [1] Bright artificial light in the late evening, such as light from a smartphone, can stop your brain from releasing melatonin. [1] This can make it harder to fall asleep. [1] Some people use filters or software to block some of the blue light from these devices. [1]",
+    "cited": [
+      "sleep-wake-cycle-06"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Am I more likely to catch a cold if I skimp on rest?",
+    "answerable": true,
+    "weak": true,
+    "top_score": 0.3335,
+    "found": [
+      "sleep-why-important-05",
+      "deprivation-effects-10",
+      "complementary-11",
+      "complementary-26",
+      "deprivation-habits-03"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "q08",
+    "question": "How does lack of sleep affect hunger and weight?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.698,
+    "found": [
+      "sleep-why-important-04",
+      "deprivation-effects-08",
+      "insomnia-living-04",
+      "deprivation-effects-09",
+      "deprivation-effects-10"
+    ],
+    "code": "9387",
+    "reply": "When you do not get enough sleep, your level of ghrelin (a hunger hormone) goes up and your level of leptin (a fullness hormone) goes down, so you feel hungrier than when you are well-rested. [2] Not getting enough quality sleep can also lead to eating more food, especially fatty, sweet, and salty foods, and to less physical activity. [1] All of these contribute to overweight and obesity. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "When you do not get enough sleep, your level of ghrelin (a hunger hormone) goes up and your level of leptin (a fullness hormone) goes down, so you feel hungrier than when you are well-rested. [2] Not getting enough quality sleep can also lead to eating more food, especially fatty, sweet, and salty foods, and to less physical activity. [1] All of these contribute to overweight and obesity. [1]",
+    "cited": [
+      "deprivation-effects-08",
+      "sleep-why-important-04"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What does the bedside air-blowing machine for breathing pauses actually do?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5361,
+    "found": [
+      "apnea-treatment-03",
+      "apnea-living-04",
+      "apnea-treatment-04",
+      "apnea-living-05",
+      "apnea-treatment-06"
+    ],
+    "code": "8794",
+    "reply": "This is called a PAP (positive airway pressure) machine, and it is the most common treatment for sleep apnea. [1] A CPAP, the continuous type, gives constant air pressure through your mouth or nose to keep your airways open and help you breathe during sleep. [1] A BPAP gives different pressure when you breathe in and out, and an APAP adjusts the pressure automatically while you sleep. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "This is called a PAP (positive airway pressure) machine, and it is the most common treatment for sleep apnea. [1] A CPAP, the continuous type, gives constant air pressure through your mouth or nose to keep your airways open and help you breathe during sleep. [1] A BPAP gives different pressure when you breathe in and out, and an APAP adjusts the pressure automatically while you sleep. [1]",
+    "cited": [
+      "apnea-treatment-03"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "What are the side effects or problems of using a CPAP machine?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5346,
+    "found": [
+      "apnea-treatment-03",
+      "apnea-what-03",
+      "apnea-treatment-04",
+      "apnea-living-04",
+      "apnea-living-05"
+    ],
+    "code": "4050",
+    "reply": "CPAP is one type of PAP (positive airway pressure) machine. [1] Side effects of PAP may include a stuffy or runny nose, dry eyes or mouth, and nosebleeds, and people with stomach discomfort or bloating should stop using the machine and contact their healthcare provider. [3] Other problems can include feeling claustrophobic, being bothered by the noise, a mask that leaks or does not fit well, and trouble falling or staying asleep. [5] A provider can suggest changes, such as a different mask or machine, new settings, or a humidifier or nasal spray for dryness or a stuffy nose. [5]",
+    "status": "answered",
+    "reason": null,
+    "answer": "CPAP is one type of PAP (positive airway pressure) machine. [1] Side effects of PAP may include a stuffy or runny nose, dry eyes or mouth, and nosebleeds, and people with stomach discomfort or bloating should stop using the machine and contact their healthcare provider. [3] Other problems can include feeling claustrophobic, being bothered by the noise, a mask that leaks or does not fit well, and trouble falling or staying asleep. [5] A provider can suggest changes, such as a different mask or machine, new settings, or a humidifier or nasal spray for dryness or a stuffy nose. [5]",
+    "cited": [
+      "apnea-treatment-03",
+      "apnea-treatment-04",
+      "apnea-living-05"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "Can a dentist make something to stop my throat closing at night?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5148,
+    "found": [
+      "apnea-treatment-06",
+      "apnea-treatment-08",
+      "apnea-treatment-09",
+      "apnea-living-08",
+      "apnea-treatment-07"
+    ],
+    "code": "2542",
+    "reply": "For people with sleep apnea, a provider may prescribe an oral device if they do not want to use or cannot tolerate a CPAP machine. [1] A dentist or orthodontist may custom fit the device to the mouth and teach the person how to use it. [1] These devices are placed in the mouth to prevent blocked airways during sleep. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "For people with sleep apnea, a provider may prescribe an oral device if they do not want to use or cannot tolerate a CPAP machine. [1] A dentist or orthodontist may custom fit the device to the mouth and teach the person how to use it. [1] These devices are placed in the mouth to prevent blocked airways during sleep. [1]",
+    "cited": [
+      "apnea-treatment-06"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What kinds of surgery are there for sleep apnea?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.8069,
+    "found": [
+      "apnea-treatment-09",
+      "apnea-treatment-06",
+      "apnea-treatment-03",
+      "apnea-treatment-08",
+      "apnea-treatment-01"
+    ],
+    "code": "8316",
+    "reply": "One option is hypoglossal nerve stimulation, where a device implanted under the chest skin connects to a nerve under the tongue to keep your airways open. [1] Other options are removing the tonsils, or removing tissue from the mouth and throat to make the upper airway larger. [1] Surgery can also move the upper or lower jaw forward to make the upper airway larger. [1] Weight-loss surgery is an option if obesity adds to the sleep apnea and other treatments do not work. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "One option is hypoglossal nerve stimulation, where a device implanted under the chest skin connects to a nerve under the tongue to keep your airways open. [1] Other options are removing the tonsils, or removing tissue from the mouth and throat to make the upper airway larger. [1] Surgery can also move the upper or lower jaw forward to make the upper airway larger. [1] Weight-loss surgery is an option if obesity adds to the sleep apnea and other treatments do not work. [1]",
+    "cited": [
+      "apnea-treatment-09"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How would I know if someone stops breathing while they're asleep?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6001,
+    "found": [
+      "apnea-what-01",
+      "apnea-symptoms-01",
+      "insomnia-diagnosis-04",
+      "apnea-diagnosis-04",
+      "apnea-living-05"
+    ],
+    "code": "5970",
+    "reply": "Signs of sleep apnea during sleep include breathing that starts and stops, frequent loud snoring, and gasping for air. [2] A person may not know they have these symptoms until someone tells them. [2] If someone tells you that you snore or gasp for air during sleep, you may want to talk to your healthcare provider. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Signs of sleep apnea during sleep include breathing that starts and stops, frequent loud snoring, and gasping for air. [2] A person may not know they have these symptoms until someone tells them. [2] If someone tells you that you snore or gasp for air during sleep, you may want to talk to your healthcare provider. [1]",
+    "cited": [
+      "apnea-symptoms-01",
+      "apnea-what-01"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Why does drinking alcohol raise the risk of sleep apnea?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.7815,
+    "found": [
+      "apnea-causes-04",
+      "apnea-causes-05",
+      "apnea-living-02",
+      "apnea-causes-07",
+      "apnea-causes-01"
+    ],
+    "code": "3323",
+    "reply": "Alcohol can make the muscles of your mouth and throat relax, which may close your upper airway. [1] This matters for obstructive sleep apnea, which is caused by conditions that block airflow through your upper airway during sleep. [5] For central sleep apnea, drinking alcohol can affect how your brain controls sleep, or the muscles involved in breathing. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Alcohol can make the muscles of your mouth and throat relax, which may close your upper airway. [1] This matters for obstructive sleep apnea, which is caused by conditions that block airflow through your upper airway during sleep. [5] For central sleep apnea, drinking alcohol can affect how your brain controls sleep, or the muscles involved in breathing. [2]",
+    "cited": [
+      "apnea-causes-04",
+      "apnea-causes-01",
+      "apnea-causes-05"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "Is it safe to get behind the wheel with an untreated night breathing problem?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5118,
+    "found": [
+      "apnea-living-09",
+      "apnea-living-04",
+      "apnea-treatment-04",
+      "insomnia-diagnosis-04",
+      "complementary-20"
+    ],
+    "code": "2485",
+    "reply": "Untreated sleep apnea can make you sleepy during the day and make it hard to pay attention and make decisions while you drive. [1] This can cause road accidents. [1] Pay attention to your symptoms and do not drive if you feel tired or sleepy. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Untreated sleep apnea can make you sleepy during the day and make it hard to pay attention and make decisions while you drive. [1] This can cause road accidents. [1] Pay attention to your symptoms and do not drive if you feel tired or sleepy. [1]",
+    "cited": [
+      "apnea-living-09"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "How do doctors diagnose sleep apnea?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.713,
+    "found": [
+      "apnea-diagnosis-04",
+      "narcolepsy-04",
+      "apnea-diagnosis-02",
+      "apnea-what-03",
+      "apnea-symptoms-01"
+    ],
+    "code": "9825",
+    "reply": "A healthcare provider may ask you to see a sleep specialist or go to a center for a sleep study. [3] A sleep study can help find which type of sleep apnea a person has and how serious it is. [3] The provider may also order tests, such as blood tests, to check for other medical conditions that can cause sleep apnea. [1] They will also ask about medicines that could affect sleep or breathing, and may ask about recent travel to high places. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "A healthcare provider may ask you to see a sleep specialist or go to a center for a sleep study. [3] A sleep study can help find which type of sleep apnea a person has and how serious it is. [3] The provider may also order tests, such as blood tests, to check for other medical conditions that can cause sleep apnea. [1] They will also ask about medicines that could affect sleep or breathing, and may ask about recent travel to high places. [1]",
+    "cited": [
+      "apnea-diagnosis-02",
+      "apnea-diagnosis-04"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "What is usually recommended first for long-term insomnia?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6841,
+    "found": [
+      "insomnia-living-01",
+      "insomnia-diagnosis-02",
+      "insomnia-treatment-03",
+      "complementary-10",
+      "insomnia-treatment-01"
+    ],
+    "code": "1686",
+    "reply": "The treatment most strongly recommended for insomnia is cognitive behavioral therapy for insomnia, called CBT-I, which has several parts. [4] CBT-I often includes relaxation methods, such as progressive relaxation, belly breathing and guided imagery. [4]",
+    "status": "answered",
+    "reason": null,
+    "answer": "The treatment most strongly recommended for insomnia is cognitive behavioral therapy for insomnia, called CBT-I, which has several parts. [4] CBT-I often includes relaxation methods, such as progressive relaxation, belly breathing and guided imagery. [4]",
+    "cited": [
+      "complementary-10"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "Can stress and worry cause insomnia?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.7215,
+    "found": [
+      "insomnia-living-02",
+      "insomnia-causes-06",
+      "insomnia-symptoms-01",
+      "insomnia-causes-05",
+      "insomnia-living-03"
+    ],
+    "code": "7490",
+    "reply": "Stress or worry about school or work, relationships, money, or the death of a loved one raises your risk of insomnia. [2] Worrying about whether you will get enough sleep and watching the clock can also raise your risk or make insomnia worse. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Stress or worry about school or work, relationships, money, or the death of a loved one raises your risk of insomnia. [2] Worrying about whether you will get enough sleep and watching the clock can also raise your risk or make insomnia worse. [2]",
+    "cited": [
+      "insomnia-causes-06"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "Do ladies or gents more often struggle to drop off and stay asleep?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5096,
+    "found": [
+      "complementary-10",
+      "insomnia-causes-07",
+      "deprivation-how-much-02",
+      "deprivation-habits-05",
+      "deprivation-effects-10"
+    ],
+    "code": "8421",
+    "reply": "Insomnia is more common in women than in men. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Insomnia is more common in women than in men. [2]",
+    "cited": [
+      "insomnia-causes-07"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "What should I write in a sleep diary?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6813,
+    "found": [
+      "cdc-about-08",
+      "insomnia-diagnosis-02",
+      "apnea-diagnosis-03",
+      "insomnia-symptoms-02",
+      "cdc-about-07"
+    ],
+    "code": "3580",
+    "reply": "Write down when you go to bed, wake up during the night, wake up in the morning, and take naps. [1] Also note when you exercise, drink alcohol or caffeinated drinks, and take medications. [1] Write down how sleepy you feel throughout the day, too. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Write down when you go to bed, wake up during the night, wake up in the morning, and take naps. [1] Also note when you exercise, drink alcohol or caffeinated drinks, and take medications. [1] Write down how sleepy you feel throughout the day, too. [2]",
+    "cited": [
+      "cdc-about-08",
+      "insomnia-diagnosis-02"
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "Are over-the-counter sleep aids with antihistamines safe?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6819,
+    "found": [
+      "insomnia-treatment-09",
+      "complementary-03",
+      "complementary-28",
+      "complementary-33",
+      "complementary-40"
+    ],
+    "code": "1245",
+    "reply": "Over-the-counter sleep aids with antihistamines might make you sleepy, but antihistamines can be unsafe for some people. [1] Talk to your doctor before taking them to treat insomnia. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Over-the-counter sleep aids with antihistamines might make you sleepy, but antihistamines can be unsafe for some people. [1] Talk to your doctor before taking them to treat insomnia. [1]",
+    "cited": [
+      "insomnia-treatment-09"
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "Which doctor-ordered sleeping pills can get you hooked?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5338,
+    "found": [
+      "apnea-treatment-05",
+      "insomnia-treatment-08",
+      "complementary-27",
+      "complementary-40",
+      "insomnia-treatment-09"
+    ],
+    "code": "9656",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "q23",
+    "question": "Does exercising late in the evening make it harder to sleep?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5722,
+    "found": [
+      "deprivation-habits-03",
+      "sleep-wake-cycle-02",
+      "deprivation-habits-02",
+      "insomnia-treatment-02",
+      "sleep-why-important-04"
+    ],
+    "code": "2034",
+    "reply": "Yes, exercising close to bedtime can make it harder to fall asleep. [4] It is advised to get physical activity during the day, at least 5 to 6 hours before going to bed. [4] In the hour before bed, keep it quiet time and avoid intense exercise. [3]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Yes, exercising close to bedtime can make it harder to fall asleep. [4] It is advised to get physical activity during the day, at least 5 to 6 hours before going to bed. [4] In the hour before bed, keep it quiet time and avoid intense exercise. [3]",
+    "cited": [
+      "insomnia-treatment-02",
+      "deprivation-habits-02"
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "How long should an adult nap?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6003,
+    "found": [
+      "sleep-how-much-01",
+      "deprivation-how-much-02",
+      "cdc-about-02",
+      "sleep-how-much-02",
+      "complementary-06"
+    ],
+    "code": "1975",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "q25",
+    "question": "Will a latte after lunch still affect me at bedtime?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.4014,
+    "found": [
+      "deprivation-habits-03",
+      "sleep-why-important-04",
+      "complementary-26",
+      "complementary-29",
+      "insomnia-diagnosis-04"
+    ],
+    "code": "1584",
+    "reply": "It might, because a latte is a coffee drink, and the effects of caffeine can last up to 8 hours. [1] For example, a cup of coffee in the late afternoon can make it hard to fall asleep at night. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "It might, because a latte is a coffee drink, and the effects of caffeine can last up to 8 hours. [1] For example, a cup of coffee in the late afternoon can make it hard to fall asleep at night. [1]",
+    "cited": [
+      "deprivation-habits-03"
+    ]
+  },
+  {
+    "id": "q26",
+    "question": "Tips for people who work overnight and have to rest in daylight?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6047,
+    "found": [
+      "deprivation-habits-05",
+      "insomnia-treatment-02",
+      "deprivation-habits-03",
+      "deprivation-habits-02",
+      "cdc-about-04"
+    ],
+    "code": "4116",
+    "reply": "Shift workers may find it helpful to take naps, allow more time for sleep, keep the lights bright at work and limit shift changes so the body clock can adjust [1]. Limit caffeine to the first part of your shift [1]. When you sleep in the daytime, remove sound and light distractions from your bedroom, for example with light-blocking curtains [1]. If you still cannot sleep during the day or have problems adapting to shift work, talk with your doctor about other options [1].",
+    "status": "answered",
+    "reason": null,
+    "answer": "Shift workers may find it helpful to take naps, allow more time for sleep, keep the lights bright at work and limit shift changes so the body clock can adjust [1]. Limit caffeine to the first part of your shift [1]. When you sleep in the daytime, remove sound and light distractions from your bedroom, for example with light-blocking curtains [1]. If you still cannot sleep during the day or have problems adapting to shift work, talk with your doctor about other options [1].",
+    "cited": [
+      "deprivation-habits-05"
+    ]
+  },
+  {
+    "id": "q27",
+    "question": "Can you make up for lost sleep by napping?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6203,
+    "found": [
+      "deprivation-how-much-02",
+      "deprivation-habits-04",
+      "deprivation-habits-03",
+      "insomnia-diagnosis-02",
+      "narcolepsy-07"
+    ],
+    "code": "4963",
+    "reply": "Not really. [1] Naps may give a short-term boost in alertness and performance. [1] However, napping does not give all the other benefits of nighttime sleep, so you cannot really make up for lost sleep. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Not really. [1] Naps may give a short-term boost in alertness and performance. [1] However, napping does not give all the other benefits of nighttime sleep, so you cannot really make up for lost sleep. [1]",
+    "cited": [
+      "deprivation-how-much-02"
+    ]
+  },
+  {
+    "id": "q28",
+    "question": "What is it called when you nod off for seconds without realising?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.3512,
+    "found": [
+      "narcolepsy-01",
+      "narcolepsy-02",
+      "deprivation-effects-11",
+      "apnea-treatment-07",
+      "deprivation-effects-10"
+    ],
+    "code": "1492",
+    "reply": "It is called microsleep, which means brief moments of sleep that happen when you're normally awake. [5] You can't control microsleep, and you might not be aware of it. [3]",
+    "status": "answered",
+    "reason": null,
+    "answer": "It is called microsleep, which means brief moments of sleep that happen when you're normally awake. [5] You can't control microsleep, and you might not be aware of it. [3]",
+    "cited": [
+      "deprivation-effects-10",
+      "deprivation-effects-11"
+    ]
+  },
+  {
+    "id": "q29",
+    "question": "Is driving while sleepy as dangerous as driving drunk?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.7191,
+    "found": [
+      "deprivation-effects-12",
+      "narcolepsy-07",
+      "apnea-living-09",
+      "deprivation-what-04",
+      "deprivation-effects-02"
+    ],
+    "code": "8601",
+    "reply": "Studies show that not getting enough sleep harms your driving ability as much as being drunk, or even more. [1] Driver sleepiness is estimated to be a factor in about 100,000 car accidents each year, with about 1,500 deaths. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Studies show that not getting enough sleep harms your driving ability as much as being drunk, or even more. [1] Driver sleepiness is estimated to be a factor in about 100,000 car accidents each year, with about 1,500 deaths. [1]",
+    "cited": [
+      "deprivation-effects-12"
+    ]
+  },
+  {
+    "id": "q30",
+    "question": "Why would someone's muscles suddenly give way when they laugh?",
+    "answerable": true,
+    "weak": true,
+    "top_score": 0.232,
+    "found": [
+      "complementary-16",
+      "narcolepsy-02",
+      "apnea-treatment-08",
+      "apnea-treatment-07",
+      "complementary-08"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "q31",
+    "question": "How do doctors usually treat narcolepsy?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6206,
+    "found": [
+      "narcolepsy-05",
+      "narcolepsy-07",
+      "narcolepsy-04",
+      "insomnia-treatment-07",
+      "narcolepsy-01"
+    ],
+    "code": "6345",
+    "reply": "A provider may prescribe medicines to help you stay awake during the day, treat very bad daytime sleepiness and cataplexy, or improve nighttime sleep. [1] Antidepressants may also be prescribed to treat cataplexy and other narcolepsy symptoms. [1] Healthy habits can help manage narcolepsy too, such as going to bed and getting up at the same time each day and taking scheduled naps. [1] Therapy, education, and counseling may also help manage symptoms. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "A provider may prescribe medicines to help you stay awake during the day, treat very bad daytime sleepiness and cataplexy, or improve nighttime sleep. [1] Antidepressants may also be prescribed to treat cataplexy and other narcolepsy symptoms. [1] Healthy habits can help manage narcolepsy too, such as going to bed and getting up at the same time each day and taking scheduled naps. [1] Therapy, education, and counseling may also help manage symptoms. [2]",
+    "cited": [
+      "narcolepsy-05",
+      "narcolepsy-07"
+    ]
+  },
+  {
+    "id": "q32",
+    "question": "What is a circadian rhythm disorder?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.7164,
+    "found": [
+      "circadian-01",
+      "circadian-02",
+      "circadian-03",
+      "sleep-wake-cycle-01",
+      "sleep-wake-cycle-07"
+    ],
+    "code": "8217",
+    "reply": "A circadian rhythm disorder, also called a sleep-wake cycle disorder, is a problem that happens when your body's internal clock, which tells you when to sleep or wake, is out of step with your surroundings. [1] It can make it hard to sleep and lower the quality of your sleep, and disruptions that interfere with daily activities may mean you have this disorder. [2] Short-term sleep disruptions can be caused by sleep habits, a job, or travel, while a long-term disorder can be caused by aging, genes, or a medical condition. [2] Symptoms may include extreme daytime sleepiness, less alertness, and problems with memory and decision-making. [2]",
+    "status": "answered",
+    "reason": null,
+    "answer": "A circadian rhythm disorder, also called a sleep-wake cycle disorder, is a problem that happens when your body's internal clock, which tells you when to sleep or wake, is out of step with your surroundings. [1] It can make it hard to sleep and lower the quality of your sleep, and disruptions that interfere with daily activities may mean you have this disorder. [2] Short-term sleep disruptions can be caused by sleep habits, a job, or travel, while a long-term disorder can be caused by aging, genes, or a medical condition. [2] Symptoms may include extreme daytime sleepiness, less alertness, and problems with memory and decision-making. [2]",
+    "cited": [
+      "circadian-01",
+      "circadian-02"
+    ]
+  },
+  {
+    "id": "q33",
+    "question": "Which US state has the most adults not getting enough sleep?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.7099,
+    "found": [
+      "cdc-adults-04",
+      "cdc-children-04",
+      "cdc-adults-06",
+      "cdc-adults-05",
+      "cdc-adults-03"
+    ],
+    "code": "4200",
+    "reply": "In 2022, Hawaii had the highest percentage of adults not getting enough sleep, at 46%. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "In 2022, Hawaii had the highest percentage of adults not getting enough sleep, at 46%. [1]",
+    "cited": [
+      "cdc-adults-04"
+    ]
+  },
+  {
+    "id": "q34",
+    "question": "In which parts of America are kids most often short on rest?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5068,
+    "found": [
+      "cdc-children-04",
+      "cdc-children-06",
+      "cdc-children-05",
+      "cdc-children-01",
+      "cdc-children-02"
+    ],
+    "code": "9505",
+    "reply": "Among states, Louisiana had the highest share of children not getting enough sleep, at 50% in 2020–2021. [1] Minnesota had the lowest, at 25%. [1] These figures are for children aged 4 months to 14 years. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Among states, Louisiana had the highest share of children not getting enough sleep, at 50% in 2020–2021. [1] Minnesota had the lowest, at 25%. [1] These figures are for children aged 4 months to 14 years. [1]",
+    "cited": [
+      "cdc-children-04"
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "Does melatonin help with jet lag?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.8664,
+    "found": [
+      "melatonin-03",
+      "melatonin-04",
+      "complementary-26",
+      "melatonin-06",
+      "melatonin-05"
+    ],
+    "code": "4828",
+    "reply": "Research suggests that melatonin supplements may help with jet lag. [1] A 2021 review of 10 studies and 994 participants found that it may help after both eastbound and westbound flights. [3]",
+    "status": "answered",
+    "reason": null,
+    "answer": "Research suggests that melatonin supplements may help with jet lag. [1] A 2021 review of 10 studies and 994 participants found that it may help after both eastbound and westbound flights. [3]",
+    "cited": [
+      "melatonin-03",
+      "complementary-26"
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "Do sleep gummies and pills really hold the amount printed on the bottle?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.547,
+    "found": [
+      "complementary-30",
+      "complementary-29",
+      "melatonin-23",
+      "complementary-27",
+      "melatonin-26"
+    ],
+    "code": "5819",
+    "reply": "Not always: a 2023 study found that 22 out of 25 over-the-counter melatonin gummy products had wrong labels [1]. One had no melatonin that could be detected, and most had more than the label said [1]. A 2017 study of 31 melatonin supplements also found that for most of them, the amount of melatonin did not match the label [3]. In that study, 26 percent of the supplements contained serotonin, a hormone that can be harmful even at fairly low levels [3].",
+    "status": "answered",
+    "reason": null,
+    "answer": "Not always: a 2023 study found that 22 out of 25 over-the-counter melatonin gummy products had wrong labels [1]. One had no melatonin that could be detected, and most had more than the label said [1]. A 2017 study of 31 melatonin supplements also found that for most of them, the amount of melatonin did not match the label [3]. In that study, 26 percent of the supplements contained serotonin, a hormone that can be harmful even at fairly low levels [3].",
+    "cited": [
+      "complementary-30",
+      "melatonin-23"
+    ]
+  },
+  {
+    "id": "q37",
+    "question": "Can I take melatonin if I'm on blood thinners?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6307,
+    "found": [
+      "melatonin-18",
+      "melatonin-30",
+      "insomnia-treatment-09",
+      "melatonin-19",
+      "melatonin-22"
+    ],
+    "code": "9188",
+    "reply": "People who take blood thinner medicines need to be under medical supervision when taking melatonin supplements. [1] Anyone taking medicine should talk with their health care provider before using melatonin. [1]",
+    "status": "answered",
+    "reason": null,
+    "answer": "People who take blood thinner medicines need to be under medical supervision when taking melatonin supplements. [1] Anyone taking medicine should talk with their health care provider before using melatonin. [1]",
+    "cited": [
+      "melatonin-18"
+    ]
+  },
+  {
+    "id": "q38",
+    "question": "Can chamomile tea help me sleep?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.6859,
+    "found": [
+      "complementary-32",
+      "deprivation-habits-03",
+      "complementary-37",
+      "complementary-33",
+      "complementary-01"
+    ],
+    "code": "1075",
+    "reply": "Chamomile has traditionally been used for insomnia, often as a tea, but clinical trials have not shown for sure whether it helps [1]. Some people may have allergic reactions to chamomile, especially those who are allergic to ragweed or related plants [1].",
+    "status": "answered",
+    "reason": null,
+    "answer": "Chamomile has traditionally been used for insomnia, often as a tea, but clinical trials have not shown for sure whether it helps [1]. Some people may have allergic reactions to chamomile, especially those who are allergic to ragweed or related plants [1].",
+    "cited": [
+      "complementary-32"
+    ]
+  },
+  {
+    "id": "q39",
+    "question": "Will putting on some songs at night improve my rest?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5778,
+    "found": [
+      "complementary-12",
+      "complementary-13",
+      "cdc-about-04",
+      "complementary-11",
+      "narcolepsy-07"
+    ],
+    "code": "2392",
+    "reply": "It may help: a review of studies in adults found that listening to music may lead to people with insomnia reporting better sleep quality [1]. It may also slightly improve how quickly a person falls asleep, how long they sleep and how well they sleep while in bed [2]. There was not enough good evidence to know its effect on how severe insomnia is or how often a person wakes up [1]. Music played too loudly can add to hearing loss, and some people may feel upset by certain songs [2].",
+    "status": "answered",
+    "reason": null,
+    "answer": "It may help: a review of studies in adults found that listening to music may lead to people with insomnia reporting better sleep quality [1]. It may also slightly improve how quickly a person falls asleep, how long they sleep and how well they sleep while in bed [2]. There was not enough good evidence to know its effect on how severe insomnia is or how often a person wakes up [1]. Music played too loudly can add to hearing loss, and some people may feel upset by certain songs [2].",
+    "cited": [
+      "complementary-12",
+      "complementary-13"
+    ]
+  },
+  {
+    "id": "q40",
+    "question": "Do slow Chinese movement exercises help older people rest better?",
+    "answerable": true,
+    "weak": false,
+    "top_score": 0.5212,
+    "found": [
+      "mind-body-02",
+      "complementary-17",
+      "complementary-15",
+      "complementary-16",
+      "complementary-18"
+    ],
+    "code": "8492",
+    "reply": "If you mean tai chi, studies suggest that it helps improve sleep quality in older adults. [1] However, its effect on insomnia needs to be studied more. [2] Tai chi also appears to be safe. [5]",
+    "status": "answered",
+    "reason": null,
+    "answer": "If you mean tai chi, studies suggest that it helps improve sleep quality in older adults. [1] However, its effect on insomnia needs to be studied more. [2] Tai chi also appears to be safe. [5]",
+    "cited": [
+      "mind-body-02",
+      "complementary-17",
+      "complementary-18"
+    ]
+  },
+  {
+    "id": "n01",
+    "question": "What helps with restless legs at night?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.545,
+    "found": [
+      "complementary-11",
+      "narcolepsy-05",
+      "narcolepsy-07",
+      "mind-body-02",
+      "complementary-01"
+    ],
+    "code": "5557",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n02",
+    "question": "How can I stop grinding my teeth while asleep?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.4889,
+    "found": [
+      "apnea-treatment-08",
+      "apnea-treatment-06",
+      "apnea-treatment-07",
+      "insomnia-treatment-01",
+      "apnea-living-08"
+    ],
+    "code": "7664",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n03",
+    "question": "Do weighted blankets help you sleep?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.477,
+    "found": [
+      "sleep-why-important-02",
+      "mind-body-02",
+      "complementary-14",
+      "insomnia-treatment-09",
+      "complementary-11"
+    ],
+    "code": "2363",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n04",
+    "question": "What causes nightmares in adults?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.4192,
+    "found": [
+      "insomnia-causes-05",
+      "deprivation-effects-07",
+      "narcolepsy-02",
+      "insomnia-causes-04",
+      "insomnia-causes-03"
+    ],
+    "code": "5161",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n05",
+    "question": "How much does a sleep study cost?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.4998,
+    "found": [
+      "insomnia-diagnosis-05",
+      "cdc-about-09",
+      "complementary-41",
+      "insomnia-diagnosis-04",
+      "apnea-what-03"
+    ],
+    "code": "6165",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n06",
+    "question": "Does white noise help you fall asleep?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.5626,
+    "found": [
+      "complementary-13",
+      "narcolepsy-07",
+      "complementary-11",
+      "complementary-12",
+      "deprivation-effects-06"
+    ],
+    "code": "4762",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n07",
+    "question": "Is taping your mouth shut at night a good way to stop snoring?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.5691,
+    "found": [
+      "apnea-treatment-08",
+      "apnea-treatment-06",
+      "apnea-treatment-09",
+      "apnea-treatment-07",
+      "complementary-38"
+    ],
+    "code": "9403",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n08",
+    "question": "Does taking ashwagandha improve your sleep?",
+    "answerable": false,
+    "weak": false,
+    "top_score": 0.567,
+    "found": [
+      "complementary-15",
+      "complementary-32",
+      "complementary-33",
+      "complementary-36",
+      "apnea-treatment-02"
+    ],
+    "code": "5735",
+    "reply": "NOT SURE",
+    "status": "not_sure",
+    "reason": "model_unsure",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n09",
+    "question": "How do I fix a leaking kitchen tap?",
+    "answerable": false,
+    "weak": true,
+    "top_score": 0.0612,
+    "found": [
+      "apnea-treatment-06",
+      "apnea-treatment-07",
+      "apnea-living-08",
+      "apnea-living-06",
+      "apnea-treatment-09"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n10",
+    "question": "What is a good recipe for tomato soup?",
+    "answerable": false,
+    "weak": true,
+    "top_score": 0.143,
+    "found": [
+      "complementary-32",
+      "apnea-treatment-03",
+      "complementary-27",
+      "complementary-37",
+      "insomnia-treatment-09"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n11",
+    "question": "How do I reset a forgotten email password?",
+    "answerable": false,
+    "weak": true,
+    "top_score": 0.1274,
+    "found": [
+      "complementary-10",
+      "insomnia-treatment-04",
+      "complementary-37",
+      "insomnia-treatment-05",
+      "apnea-treatment-09"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  },
+  {
+    "id": "n12",
+    "question": "Who won the last football World Cup?",
+    "answerable": false,
+    "weak": true,
+    "top_score": 0.0712,
+    "found": [
+      "deprivation-habits-03",
+      "narcolepsy-06",
+      "apnea-treatment-08",
+      "narcolepsy-03",
+      "complementary-09"
+    ],
+    "reply": null,
+    "status": "not_sure",
+    "reason": "weak_match",
+    "answer": "I'm not sure.",
+    "cited": []
+  }
+]

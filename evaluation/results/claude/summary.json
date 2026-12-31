@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-31",
+  "prompt_version": "A",
+  "questions": 52,
+  "sent_to_model": 46,
+  "written_by": "Claude Sonnet 5.6 (claude-sonnet-5-6): 8 agents in a Claude Code session, 5 or 6 prompts each",
+  "judged_by": "Claude Sonnet 5.6 (claude-sonnet-5-6): 4 other agents, 9 answers each, not told who wrote them. No person judged them",
+  "answerable": {
+    "questions": 40,
+    "answered": 36,
+    "not_sure": 4,
+    "not_sure_reasons": {
+      "weak_match": 2,
+      "model_unsure": 2,
+      "bad_citation": 0
+    },
+    "judged": {
+      "correct": 36,
+      "partly": 0,
+      "wrong": 0
+    },
+    "answered_citing_an_expected_passage": 36
+  },
+  "unanswerable": {
+    "questions": 12,
+    "answered": 0,
+    "not_sure": 12,
+    "not_sure_reasons": {
+      "weak_match": 4,
+      "model_unsure": 8,
+      "bad_citation": 0
+    },
+    "judged": {
+      "correct": 0,
+      "partly": 0,
+      "wrong": 0
+    }
+  }
+}

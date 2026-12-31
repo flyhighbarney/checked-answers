@@ -1,6 +1,6 @@
 # Checked Answers
 
-**Status, December 31, 2026:** Search, web page, review, typed tools with approval, an MCP server and tests work on one computer. Written answers and tool choice have not been measured with a real model. GitHub Actions passed the tests and `docker build`; the image has not been run. Pinecone and PostgreSQL have code but have not been run. The code is public on GitHub; there is no live site. Working name.
+**Status, December 31, 2026:** Search, web page, review, typed tools with approval, an MCP server and tests work on one computer. Written answers and tool choice have not been measured with the app's local model. Written answers were measured once with Claude standing in (see the README). GitHub Actions passed the tests and `docker build`; the image has not been run. Pinecone and PostgreSQL have code but have not been run. The code is public on GitHub; there is no live site. Working name.
 
 ## Problem
 People ask AI about sleep and health, and it can sound sure when it is wrong. The team running it often cannot tell which answers were bad, or whether a change made it better.
