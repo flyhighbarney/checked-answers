@@ -63,7 +63,7 @@ Of the 52 test questions, the weak-match rule stopped 6 and 46 went to Claude.
 **Read these numbers with care.**
 
 - A score of 36 of 36 from a judge that is the same model as the writer may be too generous. The session that ran the test, also Claude, read 10 of the 36 against their cited passages and agreed, and compared the other 26 with the answer points written beforehand. In one, "a latte is a coffee drink" is not stated in the passage.
-- This was one run. Claude is a far larger model than `qwen3:4b`, so it says nothing about how well the local model will do.
+- This was one run. It was Claude, not `qwen3:4b`, so it says nothing about how well the local model will do.
 - It was not one clean API call per question: each writing agent handled 5 or 6 prompts in turn, with the agent's own system prompt around them, and temperature was not set.
 - The questions were written by an AI model that had read the passages.
 
